@@ -21,530 +21,538 @@
    "label": "世界大事"
   }
  ],
- "generated_at": "2026-11-29T02:51:46.347824+00:00",
- "source_count": 25,
+ "generated_at": "2026-11-30T03:10:30.771295+00:00",
+ "source_count": 24,
  "items": [
   {
-   "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+   "published": "2026-11-30T03:10:17+00:00"
+  },
+  {
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+   "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+   "published": "2026-11-30T02:49:12+00:00"
+  },
+  {
+   "title": "Asia shares build a bounce, Nvidia in focus",
+   "url": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:48:18+00:00"
+  },
+  {
+   "title": "China's factory activity contracts for a second month in November as economy falters",
+   "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+   "published": "2026-11-30T02:47:28+00:00"
+  },
+  {
+   "title": "Veracyte general counsel sells $140,212 in common stock",
+   "url": "https://www.investing.com/news/insider-trading-news/veracyte-general-counsel-sells-140212-in-common-stock-93CH-5054846",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:46:22+00:00"
+  },
+  {
+   "title": "Outfront Media executive sells $100,940 in common stock",
+   "url": "https://www.investing.com/news/insider-trading-news/outfront-media-executive-sells-100940-in-common-stock-93CH-5054845",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:46:16+00:00"
+  },
+  {
+   "title": "Rackspace Technology CEO sells $1.6 million in shares",
+   "url": "https://www.investing.com/news/insider-trading-news/rackspace-technology-ceo-sells-16-million-in-shares-93CH-5054844",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:45:59+00:00"
+  },
+  {
+   "title": "Veracyte officer sells over $564,000 in company stock",
+   "url": "https://www.investing.com/news/insider-trading-news/veracyte-officer-sells-over-564000-in-company-stock-93CH-5054843",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:45:58+00:00"
+  },
+  {
+   "title": "Kim Jong Un to visit China, says state media",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "published": "2026-11-30T02:41:45+00:00"
+  },
+  {
+   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+   "published": "2026-11-30T02:34:00+00:00"
+  },
+  {
+   "title": "特朗普对华立场软化引发两党议员不满",
+   "url": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "特朗普对习近平示好和支持黄仁勋复职的举动引发两党对华鹰派的不满。民主党人抨击总统将企业利润置于国家安全之上，共和党人也可能对特朗普的对华政策发起挑战。 Kenny Holston/The New York Times",
+   "published": "2026-11-30T02:31:56+00:00"
+  },
+  {
+   "title": "Biocardia CEO Peter Altman buys $872 in stock",
+   "url": "https://www.investing.com/news/insider-trading-news/biocardia-ceo-peter-altman-buys-872-in-stock-93CH-5054836",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-30T02:31:08+00:00"
+  },
+  {
+   "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
    "source": "The Guardian",
    "category": "world",
-   "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone fea…",
-   "published": "2026-11-29T02:34:50+00:00"
+   "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily new…",
+   "published": "2026-11-30T02:26:21+00:00"
   },
   {
-   "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+   "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+   "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+   "published": "2026-11-30T02:24:45+00:00"
+  },
+  {
+   "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
    "source": "The Guardian",
    "category": "world",
-   "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election…",
-   "published": "2026-11-29T02:22:50+00:00"
+   "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily po…",
+   "published": "2026-11-30T02:06:10+00:00"
   },
   {
-   "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
-   "url": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T02:21:10+00:00"
-  },
-  {
-   "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-   "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+   "title": "Israel to seek death penalty for Palestinian in first case under new law",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
    "source": "Al Jazeera",
    "category": "world",
-   "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
-   "published": "2026-11-29T01:53:50+00:00"
+   "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+   "published": "2026-11-30T02:04:11+00:00"
   },
   {
-   "title": "Police officer set on fire during Albania protests",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+   "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+   "published": "2026-11-30T02:00:50+00:00"
+  },
+  {
+   "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
    "source": "Al Jazeera",
    "category": "world",
-   "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
-   "published": "2026-11-29T01:47:57+00:00"
+   "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+   "published": "2026-11-30T01:55:24+00:00"
   },
   {
-   "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-   "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+   "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+   "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
    "source": "The Guardian",
    "category": "world",
-   "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local electi…",
-   "published": "2026-11-29T01:41:18+00:00"
+   "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took h…",
+   "published": "2026-11-30T01:47:56+00:00"
   },
   {
-   "title": "College Board cyberattack exposes user data, disrupts account registration",
-   "url": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T01:38:36+00:00"
-  },
-  {
-   "title": "Electric scooter interrupts Polish football match",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
-   "published": "2026-11-29T01:32:06+00:00"
-  },
-  {
-   "title": "Health in Tech executive sells $10,733 in stock",
-   "url": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T01:31:02+00:00"
-  },
-  {
-   "title": "5 charging mistakes that could ruin your phone's battery life",
-   "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Avoid these habits to get the most out of your phone's battery.",
-   "published": "2026-11-29T01:30:00+00:00"
-  },
-  {
-   "title": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
-   "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T01:15:48+00:00"
-  },
-  {
-   "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
-   "url": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T01:15:42+00:00"
-  },
-  {
-   "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
-   "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-29T01:12:18+00:00"
-  },
-  {
-   "title": "Men in Vienna rally against violence towards women",
-   "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
-   "published": "2026-11-29T01:08:17+00:00"
-  },
-  {
-   "title": "The pros and cons of using mechanical vs. membrane keyboards",
-   "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-   "published": "2026-11-29T01:00:00+00:00"
-  },
-  {
-   "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-   "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+   "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
    "source": "Hacker News",
    "category": "tech",
    "summary": "",
-   "published": "2026-11-29T00:57:07+00:00"
+   "published": "2026-11-30T01:40:11+00:00"
   },
   {
-   "title": "Can the US regain influence in the Sahel?",
-   "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
    "source": "Al Jazeera",
    "category": "world",
-   "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
-   "published": "2026-11-29T00:49:29+00:00"
+   "summary": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
+   "published": "2026-11-30T01:39:59+00:00"
   },
   {
-   "title": "How long is a new smart TV actually supposed to last?",
-   "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-   "published": "2026-11-29T00:45:00+00:00"
-  },
-  {
-   "title": "Almost every great Black Friday deal is still available",
-   "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+   "title": "The best Cyber Monday deals you can already shop",
+   "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
    "source": "The Verge",
    "category": "tech",
-   "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs o…",
-   "published": "2026-11-29T00:31:07+00:00"
+   "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Bl…",
+   "published": "2026-11-30T01:12:28+00:00"
   },
   {
-   "title": "Are Intel Arc GPUs still worth buying in 2026?",
-   "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-   "published": "2026-11-29T00:30:00+00:00"
-  },
-  {
-   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
-   "published": "2026-11-29T00:25:48+00:00"
-  },
-  {
-   "title": "11 handy ways you can reuse your old iPad",
-   "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
-   "published": "2026-11-29T00:15:00+00:00"
-  },
-  {
-   "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California…",
-   "published": "2026-11-29T00:12:00+00:00"
-  },
-  {
-   "title": "Lua as a Query Language",
-   "url": "https://remy.wang/blog/lua-ql.html",
+   "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+   "url": "https://arxiv.org/abs/2611.33896",
    "source": "Hacker News",
    "category": "tech",
    "summary": "",
-   "published": "2026-11-29T00:09:06+00:00"
+   "published": "2026-11-30T01:08:47+00:00"
   },
   {
-   "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
-   "url": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-11-30T00:53:27+00:00"
+  },
+  {
+   "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+   "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+   "published": "2026-11-30T00:47:55+00:00"
+  },
+  {
+   "title": "菲律賓前總統杜特爾特為何在海牙受審？",
+   "url": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "這宗針對現年81歲的杜特爾特的案件，源於他發動的血腥「禁毒戰爭」，該行動導致數千人喪生。他是首位被國際刑事法院起訴的亞洲領導人——如果罪名成立，他將成為首名在該法院被定罪的前國家元首或政府首腦。",
+   "published": "2026-11-30T00:43:34+00:00"
+  },
+  {
+   "title": "「他們只是不停地殺戮」：菲前總統杜特爾特庭審重揭其暴力禁毒戰爭記憶",
+   "url": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "它為羅德里戈·杜特蒂禁毒運動的數千名受害者提供了自殺戮開始以來一直被剝奪的問責。",
+   "published": "2026-11-30T00:42:50+00:00"
+  },
+  {
+   "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat count…",
+   "published": "2026-11-30T00:34:39+00:00"
+  },
+  {
+   "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+   "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-11-30T00:32:59+00:00"
+  },
+  {
+   "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+   "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+   "published": "2026-11-30T00:29:00+00:00"
+  },
+  {
+   "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies Get our breaking news email , f…",
+   "published": "2026-11-30T00:27:21+00:00"
+  },
+  {
+   "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+   "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’ A Harry Styles fan has been hospitalised with multiple…",
+   "published": "2026-11-30T00:17:27+00:00"
+  },
+  {
+   "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+   "published": "2026-11-30T00:14:34+00:00"
+  },
+  {
+   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+   "published": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "published": "2026-11-29T23:43:42+00:00"
+  },
+  {
+   "title": "黄仁勋将出席美国国会三场听证会 就出口管制等接受质询",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588482.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "11月30日，据彭博社报道，上周，黄仁勋(Jensen Huang)在复职后受到了许多英伟达员工的热烈欢迎。 现在，他将面临一批要求更严苛的听众：心存担忧的美国国会议员。",
+   "published": "2026-11-29T23:39:51+00:00",
+   "impact": true
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
+   "published": "2026-11-29T23:39:37+00:00"
+  },
+  {
+   "title": "SpaceX否认伊朗使用星链攻击美军 要求《华盛顿邮报》撤稿道歉",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588480.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "11月30日，据CNBC报道，当地时间周日，SpaceX否认了《华盛顿邮报》的一篇报道。该报道称， 伊朗军队曾利用该公司的星链卫星互联网服务攻击美军。SpaceX要求该报撤回报道并道歉。",
+   "published": "2026-11-29T23:39:15+00:00"
+  },
+  {
+   "title": "年薪超40万美元 谷歌电子电气工程师揭秘AI时代被忽视的高薪岗位",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588478.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "据《商业内幕》报道， 当大量科技人才涌向AI软件开发领域时，一个长期被忽视的传统技术岗位正在迎来新的发展机遇：电子电气工程师。 现年38岁的Google电子电气工程师尼基拉·波图库奇（Nikhila Pothukuchi）拥有约12年的从业经验，曾先后任职于英特尔、微软和Google。如今，她在Google的年度总薪酬超过40万美元。在她看来，随着AI需求日…",
+   "published": "2026-11-29T23:38:53+00:00"
+  },
+  {
+   "title": "美国科技富豪如何避税：黄仁勋、马斯克等用GRAT信托转移200亿美元股票",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1588476.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "据《金融时报》报道， 美国民主党计划堵上一项深受科技亿万富豪青睐的税收漏洞。 包括英伟达CEO黄仁勋、SpaceX创始人埃隆·马斯克、微软CEO萨提亚·纳德拉以及AMD CEO苏姿丰在内的多位科技巨头掌门人，都曾利用这一机制进行财富传承。",
+   "published": "2026-11-29T23:37:54+00:00"
+  },
+  {
+   "title": "Porting Old Llamasoft Games to iOS",
+   "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-11-29T23:37:49+00:00"
+  },
+  {
+   "title": "消息称乐高建筑系列21070为吴哥窟套装 含3142块积木",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588474.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "乐高建筑系列有一款超大型新套装计划于2027年3月推出，目前已被认出是用积木还原的吴哥窟。如果报道属实，这款即将推出的模型将是乐高这个延续多年的积木地标系列中规模最大的几款之一。",
+   "published": "2026-11-29T23:37:37+00:00"
+  },
+  {
+   "title": "Cyanobacterium can adapt to simulated Martian conditions",
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-11-29T23:36:54+00:00"
+  },
+  {
+   "title": "Xbox精英手柄3代再遭泄露 黑五原型机现身网络",
+   "url": "https://www.cnbeta.com.tw/articles/game/1588472.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "微软Xbox精英系列3代手柄的传闻似乎从未停歇。近日，一名Reddit用户在r/Xbox和r/XboxController版块发布了照片和视频，展示其于黑色星期五期间获得的一台手柄实体机。帖子将其称为“精英系列3代原型机”，从机身标签来看也确实如此。",
+   "published": "2026-11-29T23:34:28+00:00"
+  },
+  {
+   "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+   "url": "https://sspai.com/post/119766",
+   "source": "少数派",
+   "category": "tech",
+   "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "published": "2026-11-29T23:29:35+00:00"
+  },
+  {
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "published": "2026-11-29T23:19:35+00:00",
+   "impact": true
+  },
+  {
+   "title": "Here are the major earnings before the open Monday",
+   "url": "https://seekingalpha.com/news/4677139-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "source": "Seeking Alpha",
    "category": "market",
    "summary": "",
-   "published": "2026-11-29T00:05:11+00:00"
+   "published": "2026-11-29T23:00:21+00:00"
   },
   {
-   "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-   "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out.",
-   "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-   "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email , free app or daily news podca…",
-   "published": "2026-11-28T23:36:34+00:00"
-  },
-  {
-   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-   "url": "https://github.com/Zabaca/peat",
-   "source": "Hacker News",
-   "category": "tech",
+   "title": "Rubrik Q3 2027 Earnings Preview",
+   "url": "https://seekingalpha.com/news/4677020-rubrik-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
    "summary": "",
-   "published": "2026-11-28T22:39:20+00:00"
+   "published": "2026-11-29T22:35:00+00:00"
   },
   {
-   "title": "Why Spain's upcoming election matters to the world",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+   "title": "Pyxis Tankers Q3 Earnings Preview",
+   "url": "https://seekingalpha.com/news/4677021-pyxis-tankers-q3-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-29T22:35:00+00:00"
+  },
+  {
+   "title": "Spain's conservative party wins, but will need far-right to govern",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
    "source": "NPR World",
    "category": "world",
-   "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-   "published": "2026-11-28T22:31:17+00:00"
+   "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+   "published": "2026-11-29T22:23:49+00:00"
   },
   {
-   "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "Communities say race for Congo's cobalt is poisoning their lives",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and cla…",
+   "published": "2026-11-29T22:20:49+00:00"
+  },
+  {
+   "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+   "published": "2026-11-29T22:20:43+00:00"
+  },
+  {
+   "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+   "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and…",
+   "published": "2026-11-29T22:18:59+00:00"
+  },
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "published": "2026-11-29T21:54:57+00:00"
+  },
+  {
+   "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+   "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected albu…",
+   "published": "2026-11-29T21:54:06+00:00"
+  },
+  {
+   "title": "Thames Water creditors propose government oversight in $13B rescue bid",
+   "url": "https://seekingalpha.com/news/4677147-thames-water-creditors-propose-government-oversight-in-13b-rescue-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
    "category": "market",
-   "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-   "published": "2026-11-28T22:30:00+00:00"
+   "summary": "",
+   "published": "2026-11-29T21:47:41+00:00"
   },
   {
-   "title": "Iran reportedly used Starlink in military operations against U.S.",
-   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of selec…",
+   "published": "2026-11-29T21:43:48+00:00"
+  },
+  {
+   "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+   "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAM…",
+   "published": "2026-11-29T21:43:00+00:00"
+  },
+  {
+   "title": "These are some of our favorite Cyber Monday deals under $100",
+   "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into yo…",
+   "published": "2026-11-29T21:29:47+00:00"
+  },
+  {
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "published": "2026-11-29T21:29:31+00:00"
+  },
+  {
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "published": "2026-11-29T21:25:49+00:00"
+  },
+  {
+   "title": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces",
+   "url": "https://seekingalpha.com/news/4677146-spacex-denies-report-linking-starlink-to-iranian-attacks-on-u-s-forces?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-11-29T21:20:14+00:00"
+  },
+  {
+   "title": "Harry Styles fan injured after falling from balcony at concert",
+   "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+   "published": "2026-11-29T21:00:57+00:00"
+  },
+  {
+   "title": "Is the newsletter business slowing down?",
+   "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+   "published": "2026-11-29T20:20:12+00:00"
+  },
+  {
+   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
    "source": "TechCrunch",
    "category": "tech",
    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-   "published": "2026-11-28T22:28:01+00:00"
+   "published": "2026-11-29T19:46:59+00:00"
   },
   {
-   "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-   "published": "2026-11-28T22:24:42+00:00",
-   "impact": true
-  },
-  {
-   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
-   "published": "2026-11-28T22:15:00+00:00"
-  },
-  {
-   "title": "PocketBase has moved off GitHub",
-   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-11-28T22:12:15+00:00"
-  },
-  {
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu…",
-   "published": "2026-11-28T21:47:53+00:00"
-  },
-  {
-   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-   "url": "https://trost.co/venndetta/",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats…",
-   "published": "2026-11-28T21:47:13+00:00"
-  },
-  {
-   "title": "The importance of understanding what the fuck is going on",
-   "url": "https://blog.jsbarretto.com/post/understanding",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-11-28T21:41:36+00:00"
-  },
-  {
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-   "published": "2026-11-28T21:25:53+00:00"
-  },
-  {
-   "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-   "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the…",
-   "published": "2026-11-28T20:47:20+00:00"
-  },
-  {
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "published": "2026-11-28T20:45:00+00:00"
-  },
-  {
-   "title": "台灣「九合一」選舉BBC視像直播：蔣萬安台北連任 藍綠六都市長平分秋色",
-   "url": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "台灣2026年「九合一」地方選舉與核電政策公投案投票結束，BBC中文邀請專家學者點評，並連線選後集會現場，與你緊貼開票過程。",
-   "published": "2026-11-28T20:44:05+00:00"
-  },
-  {
-   "title": "A tech girlie’s Black Friday guide to fabulous nails",
-   "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get…",
-   "published": "2026-11-28T20:31:53+00:00"
-  },
-  {
-   "title": "People are pissed about Shrek 5’s new look",
-   "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more…",
-   "published": "2026-11-28T20:04:57+00:00"
-  },
-  {
-   "title": "机构预测DRAM价格或于2027年下半年企稳 2028年回落",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1588366.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "围绕DRAM短缺还将持续多久，业界此前出现了多种判断。SK海力士预计供应紧张可能延续至2030年，美光首席执行官认为2027年和2028年的情况会更糟，戴尔首席执行官也作出了类似表态。不过，最新行业预测显示，这一时间表可能被高估。",
-   "published": "2026-11-28T19:42:45+00:00"
-  },
-  {
-   "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
-   "url": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%",
+   "url": "https://seekingalpha.com/news/4677145-hunger-games-leads-thanksgiving-box-office-as-holiday-ticket-sales-fall-25-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "source": "Seeking Alpha",
    "category": "market",
    "summary": "",
-   "published": "2026-11-28T19:39:10+00:00"
-  },
-  {
-   "title": "Here’s what other Verge readers bought during Black Friday",
-   "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but f…",
-   "published": "2026-11-28T19:25:03+00:00"
-  },
-  {
-   "title": "美国AI数据中心建设热潮加剧全美建筑劳动力紧张局面",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1588364.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "美国总统特朗普此前表示，美国企业若在美国境外建设数据中心，将会面临高额税收。“有很多地区迫切想要引进数据中心，这些地方条件优越，能源供给充足，各项配套齐全。”特朗普在当周一场重要活动尾声如是说。",
-   "published": "2026-11-28T19:20:25+00:00"
-  },
-  {
-   "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-   "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matchi…",
-   "published": "2026-11-28T19:15:37+00:00"
-  },
-  {
-   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 misse…",
-   "published": "2026-11-28T18:46:09+00:00"
-  },
-  {
-   "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-   "url": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-28T18:27:39+00:00"
-  },
-  {
-   "title": "台灣「九合一」選舉落幕：沈伯洋承認敗選 蔣萬安連任台北市長",
-   "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
-   "published": "2026-11-28T18:21:05+00:00"
-  },
-  {
-   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-   "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-   "published": "2026-11-28T18:15:00+00:00"
-  },
-  {
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“Retirement is a financial status, not an age.”",
-   "published": "2026-11-28T18:03:00+00:00"
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "published": "2026-11-28T18:01:05+00:00"
-  },
-  {
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-   "published": "2026-11-28T17:46:47+00:00"
-  },
-  {
-   "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-   "url": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-28T17:22:49+00:00"
-  },
-  {
-   "title": "台积电最新路线图显示多数芯片厂商将在2纳米节点停留更久",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1588362.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "台积电在2026年北美技术研讨会上公布了延伸至2029年的制程路线图。按照新策略，台积电将面向客户端应用每年推出一个新节点，而面向高性能计算和人工智能应用的节点则每两年更新一次。这意味着，尽管台积电仍在快速推进先进制程，大多数芯片设计厂商并不会同步跟进，而是会在2纳米家族上停留更长时间。",
-   "published": "2026-11-28T17:08:58+00:00"
-  },
-  {
-   "title": "研究发现鱼油中的EPA可能干扰脑损伤后的修复过程",
-   "url": "https://www.cnbeta.com.tw/articles/science/1588360.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "鱼油补充剂长期被宣传有益心脏和大脑健康，但一项新研究提示，鱼油中的一种欧米伽-3脂肪酸——EPA，可能在轻度脑外伤后干扰大脑的自我修复过程。这项研究由南卡罗来纳医科大学和冷泉港实验室等机构合作完成，并发表在《细胞报告》上。",
-   "published": "2026-11-28T17:07:26+00:00"
-  },
-  {
-   "title": "B-21“突袭者”首次投掷常规武器 迈入武器测试新阶段",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1588358.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "美国诺斯罗普·格鲁曼公司研制的B-21“突袭者”战略隐身轰炸机近日通过一项重要里程碑。一架从加利福尼亚州爱德华兹空军基地起飞的测试飞机成功释放了一枚常规武器，为计划于明年进行的部署做准备。",
-   "published": "2026-11-28T17:06:30+00:00"
-  },
-  {
-   "title": "Real estate stocks jump amid broader market optimism",
-   "url": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-28T17:00:59+00:00"
-  },
-  {
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-   "published": "2026-11-28T16:53:20+00:00",
-   "impact": true
-  },
-  {
-   "title": "This new sports app is designed specifically for women’s sports",
-   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-   "published": "2026-11-28T16:43:39+00:00"
-  },
-  {
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-   "published": "2026-11-28T16:18:58+00:00"
-  },
-  {
-   "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
-   "url": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-11-28T16:03:28+00:00"
-  },
-  {
-   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "published": "2026-11-28T16:00:00+00:00"
+   "published": "2026-11-29T19:39:50+00:00"
   },
   {
    "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
@@ -552,15 +560,183 @@
    "source": "MarketWatch",
    "category": "market",
    "summary": "“My wife stopped working outside the home in 1970.”",
-   "published": "2026-11-28T15:30:00+00:00"
+   "published": "2026-11-29T19:15:00+00:00"
   },
   {
-   "title": "光盘技术奠基人詹姆斯·拉塞尔逝世 享年95岁",
-   "url": "https://www.cnbeta.com.tw/articles/science/1588356.htm",
-   "source": "cnBeta",
+   "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+   "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, co…",
+   "published": "2026-11-29T19:04:31+00:00"
+  },
+  {
+   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+   "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+   "published": "2026-11-29T19:00:00+00:00"
+  },
+  {
+   "title": "Trump-backed crypto token takes another dive",
+   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+   "source": "TechCrunch",
    "category": "tech",
-   "summary": "美国物理学家詹姆斯·T·拉塞尔日前在华盛顿州贝尔维尤平静离世，享年95岁。他的家人证实了这一消息。拉塞尔在20世纪60年代至70年代初发明了首个数字光学记录与回放系统，为CD、DVD和蓝光光盘技术奠定了基础，也推动音乐、电影和数据存储迈入数字化时代。",
-   "published": "2026-11-28T15:21:59+00:00"
+   "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+   "published": "2026-11-29T18:38:49+00:00"
+  },
+  {
+   "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+   "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+   "published": "2026-11-29T18:23:27+00:00"
+  },
+  {
+   "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+   "published": "2026-11-29T17:36:28+00:00"
+  },
+  {
+   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+   "published": "2026-11-29T16:01:00+00:00"
+  },
+  {
+   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+   "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“Retirement is a financial status, not an age.”",
+   "published": "2026-11-29T15:45:00+00:00"
+  },
+  {
+   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+   "published": "2026-11-29T15:15:00+00:00"
+  },
+  {
+   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+   "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+   "published": "2026-11-29T14:37:00+00:00"
+  },
+  {
+   "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
+   "url": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "台灣「九合一」地方選舉落幕，國民黨守住雙北，民進黨則擴大地方執政版圖。選後有人歡慶、有人失望，學者認為藍綠各有斬獲，而蔣萬安、沈伯洋等新生代政治人物的表現，也為2028年總統大選增添變數。",
+   "published": "2026-11-29T14:12:01+00:00"
+  },
+  {
+   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+   "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers A…",
+   "published": "2026-11-29T14:00:22+00:00"
+  },
+  {
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more w…",
+   "published": "2026-11-29T12:37:38+00:00"
+  },
+  {
+   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences bet…",
+   "published": "2026-11-29T11:46:08+00:00"
+  },
+  {
+   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+   "published": "2026-11-29T11:29:44+00:00"
+  },
+  {
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled we…",
+   "published": "2026-11-29T11:12:57+00:00"
+  },
+  {
+   "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
+   "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
+   "published": "2026-11-29T10:46:38+00:00"
+  },
+  {
+   "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
+   "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
+   "published": "2026-11-29T10:39:13+00:00"
+  },
+  {
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook a…",
+   "published": "2026-11-29T10:14:12+00:00"
+  },
+  {
+   "title": "Spaniards vote in contentious election that could see far-right gains",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+   "published": "2026-11-29T09:38:16+00:00"
+  },
+  {
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear w…",
+   "published": "2026-11-29T09:35:23+00:00"
+  },
+  {
+   "title": "ArcZip：更关心「下一步」的解压工具",
+   "url": "https://sspai.com/post/119133",
+   "source": "少数派",
+   "category": "tech",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published": "2026-11-29T07:54:33+00:00"
+  },
+  {
+   "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+   "url": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
+   "published": "2026-11-29T04:35:13+00:00"
   },
   {
    "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
@@ -579,30 +755,6 @@
    "published": "2026-11-28T14:49:04+00:00"
   },
   {
-   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-   "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs…",
-   "published": "2026-11-28T14:45:01+00:00"
-  },
-  {
-   "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-   "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-   "published": "2026-11-28T14:34:57+00:00"
-  },
-  {
-   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-   "published": "2026-11-28T14:34:51+00:00"
-  },
-  {
    "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
    "url": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
    "source": "爱范儿",
@@ -611,117 +763,12 @@
    "published": "2026-11-28T14:13:03+00:00"
   },
   {
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-   "published": "2026-11-28T14:10:01+00:00"
-  },
-  {
-   "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-   "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-   "published": "2026-11-28T14:06:43+00:00"
-  },
-  {
-   "title": "AI data center boom strains construction labor across the U.S.",
-   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-   "published": "2026-11-28T14:00:01+00:00"
-  },
-  {
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "published": "2026-11-28T14:00:00+00:00"
-  },
-  {
-   "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-   "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in whic…",
-   "published": "2026-11-28T13:46:46+00:00"
-  },
-  {
-   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticiz…",
-   "published": "2026-11-28T13:42:00+00:00"
-  },
-  {
    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
    "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
    "source": "Ars Technica",
    "category": "tech",
    "summary": "Kindles are getting costlier faster than they're getting better.",
    "published": "2026-11-28T12:00:20+00:00"
-  },
-  {
-   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-   "published": "2026-11-28T11:35:34+00:00"
-  },
-  {
-   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-   "published": "2026-11-28T11:32:37+00:00"
-  },
-  {
-   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2…",
-   "published": "2026-11-28T11:12:30+00:00"
-  },
-  {
-   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-   "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skil…",
-   "published": "2026-11-28T10:48:18+00:00"
-  },
-  {
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "published": "2026-11-28T10:34:58+00:00",
-   "impact": true
-  },
-  {
-   "title": "台灣「九合一」選舉與核電公投：開票結果實時更新",
-   "url": "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "台灣「九合一」選舉與核能政策公投投票結束，全台1.8萬餘處投票所隨即即場點票。BBC中文緊貼開票進展。",
-   "published": "2026-11-28T08:31:23+00:00"
-  },
-  {
-   "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
-   "url": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-   "published": "2026-11-28T06:39:08+00:00"
   },
   {
    "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
@@ -740,37 +787,20 @@
    "published": "2026-11-28T03:30:00+00:00"
   },
   {
+   "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+   "url": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-11-28T00:50:17+00:00"
+  },
+  {
    "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
    "url": "https://sspai.com/post/119686",
    "source": "少数派",
    "category": "tech",
    "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
    "published": "2026-11-28T00:47:47+00:00"
-  },
-  {
-   "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
-   "url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "台灣1965萬選民將票選縣市長、地方議員、鄉鎮村里長等將近1.11萬名公職人員，同時公投決定日後能源政策。",
-   "published": "2026-11-28T00:00:00+00:00"
-  },
-  {
-   "title": "Sudan's lost generation: War is stealing the childhood of millions",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-   "published": "2026-11-27T22:54:53+00:00",
-   "impact": true
-  },
-  {
-   "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-   "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just t…",
-   "published": "2026-11-27T19:38:37+00:00"
   },
   {
    "title": "The best Black Friday deals Ars could find",
@@ -781,30 +811,6 @@
    "published": "2026-11-27T17:05:37+00:00"
   },
   {
-   "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
-   "url": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "新世代的宝马，依旧是「驾驶者之车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-11-27T16:41:37+00:00"
-  },
-  {
-   "title": "台灣「九合一」選舉：六都市長候選人簡介",
-   "url": "https://www.bbc.com/zhongwen/articles/cwlymzm5mnxyo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "這場選舉將影響藍綠政治版圖，六都選情備受關注，包括台北、新北、桃園、台中、台南、高雄，BBC中文整理各地候選人的簡介。",
-   "published": "2026-11-27T16:04:01+00:00"
-  },
-  {
-   "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
-   "url": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "生活方式，可大可小。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-11-27T15:29:34+00:00"
-  },
-  {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
    "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
    "source": "Ars Technica",
@@ -813,28 +819,12 @@
    "published": "2026-11-27T12:05:01+00:00"
   },
   {
-   "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-   "published": "2026-11-27T11:49:50+00:00"
-  },
-  {
    "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
    "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
    "source": "Ars Technica",
    "category": "tech",
    "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
    "published": "2026-11-27T11:30:04+00:00"
-  },
-  {
-   "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up…",
-   "published": "2026-11-27T09:46:13+00:00"
   },
   {
    "title": "本周看什么 | 最近值得一看的 8 部作品",
@@ -878,14 +868,6 @@
    "published": "2026-11-27T01:47:22+00:00"
   },
   {
-   "title": "派早报：1Password 确认内部系统遭入侵等",
-   "url": "https://sspai.com/post/119632",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。 查看全文",
-   "published": "2026-11-27T00:27:38+00:00"
-  },
-  {
    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
    "url": "https://huggingface.co/blog/video-trainium3",
    "source": "Hugging Face",
@@ -910,14 +892,6 @@
    "published": "2026-11-26T21:35:45+00:00"
   },
   {
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "published": "2026-11-26T20:03:54+00:00"
-  },
-  {
    "title": "在中国，“女凝”正在推动一场新的娱乐消费热潮",
    "url": "https://cn.nytimes.com/business/20261127/china-women-spending-entertainment/?utm_source=RSS",
    "source": "纽约时报中文",
@@ -926,37 +900,12 @@
    "published": "2026-11-26T19:48:10+00:00"
   },
   {
-   "title": "华为：从被美国制裁到成为中国人工智能战略的核心",
-   "url": "https://cn.nytimes.com/business/20261127/huawei-trump-china-ai/?utm_source=RSS",
-   "source": "纽约时报中文",
-   "category": "world",
-   "summary": "七年前，特朗普政府对华为的打压威胁到该公司的生存。如今，华为已成为北京在人工智能领域挑战美国的核心。其芯片是中国目前最接近英伟达先进半导体的替代品。 Matthew Lloyd/PA Wire, via Associated Press 2015年，中国最高领导人习近平与华为创始人任正非在伦敦。",
-   "published": "2026-11-26T19:07:14+00:00",
-   "impact": true
-  },
-  {
-   "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-   "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-   "published": "2026-11-26T18:00:29+00:00"
-  },
-  {
    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
    "source": "Hugging Face",
    "category": "ai",
    "summary": "",
    "published": "2026-11-26T11:37:17+00:00"
-  },
-  {
-   "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-   "url": "https://sspai.com/post/116773",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-   "published": "2026-11-26T09:30:00+00:00"
   },
   {
    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -1141,72 +1090,72 @@
    "url": "https://github.com/Marvisak/VIctory",
    "desc": "An attempt at running GTA VI on PC",
    "lang": "Rust",
-   "stars": 14176,
-   "forks": 2534
-  },
-  {
-   "name": "erkamyaman/rust-anything",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, J…",
-   "lang": "Rust",
-   "stars": 11171,
-   "forks": 913
-  },
-  {
-   "name": "xcl-dev/xcl",
-   "url": "https://github.com/xcl-dev/xcl",
-   "desc": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system…",
-   "lang": "Rust",
-   "stars": 8810,
-   "forks": 1231
-  },
-  {
-   "name": "4lwayz/portwatch-vi",
-   "url": "https://github.com/4lwayz/portwatch-vi",
-   "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-   "lang": "JavaScript",
-   "stars": 7346,
-   "forks": 222
+   "stars": 14418,
+   "forks": 2652
   },
   {
    "name": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 2…",
    "lang": "Rust",
-   "stars": 7142,
-   "forks": 2329
+   "stars": 9584,
+   "forks": 2950
+  },
+  {
+   "name": "xcl-dev/xcl",
+   "url": "https://github.com/xcl-dev/xcl",
+   "desc": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system…",
+   "lang": "Rust",
+   "stars": 8882,
+   "forks": 1247
+  },
+  {
+   "name": "4lwayz/portwatch-vi",
+   "url": "https://github.com/4lwayz/portwatch-vi",
+   "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "lang": "JavaScript",
+   "stars": 7708,
+   "forks": 237
   },
   {
    "name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your codin…",
    "lang": "Rust",
-   "stars": 4712,
-   "forks": 338
+   "stars": 4939,
+   "forks": 367
   },
   {
    "name": "AFK-surf/xnulinux",
    "url": "https://github.com/AFK-surf/xnulinux",
    "desc": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
    "lang": "C",
-   "stars": 4630,
-   "forks": 241
+   "stars": 4769,
+   "forks": 255
   },
   {
-   "name": "fxceless/victory-fork",
-   "url": "https://github.com/fxceless/victory-fork",
-   "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game file…",
-   "lang": "Rust",
-   "stars": 3386,
-   "forks": 1010
+   "name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Brai…",
+   "lang": "Python",
+   "stars": 3761,
+   "forks": 582
+  },
+  {
+   "name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agent…",
+   "lang": "TypeScript",
+   "stars": 3677,
+   "forks": 563
   },
   {
    "name": "ProjectLeonida/mandy",
    "url": "https://github.com/ProjectLeonida/mandy",
    "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
    "lang": "Python",
-   "stars": 3292,
-   "forks": 707
+   "stars": 3558,
+   "forks": 751
   }
  ],
  "quotes": [
@@ -1230,7 +1179,7 @@
    "symbol": "^DJI",
    "name": "道琼斯",
    "price": 50774.94,
-   "change": 591.99,
+   "change": 592.04,
    "pct": 1.18,
    "currency": "USD"
   },
@@ -1253,61 +1202,61 @@
   {
    "symbol": "^HSI",
    "name": "恒生指数",
-   "price": 22694.77,
-   "change": 467.87,
-   "pct": 2.1,
+   "price": 22747.29,
+   "change": 52.52,
+   "pct": 0.23,
    "currency": "HKD"
   },
   {
    "symbol": "000001.SS",
    "name": "上证指数",
-   "price": 3606.49,
-   "change": 129.61,
-   "pct": 3.73,
+   "price": 3625.97,
+   "change": 19.48,
+   "pct": 0.54,
    "currency": "CNY"
   },
   {
    "symbol": "^N225",
    "name": "日经 225",
-   "price": 58711.11,
-   "change": 1211.91,
-   "pct": 2.11,
+   "price": 59465.29,
+   "change": 754.18,
+   "pct": 1.28,
    "currency": "JPY"
   },
   {
    "symbol": "GC=F",
    "name": "黄金",
-   "price": 3668.5,
-   "change": 103.9,
-   "pct": 2.91,
+   "price": 3692.2,
+   "change": 23.7,
+   "pct": 0.65,
    "currency": "USD"
   },
   {
    "symbol": "CL=F",
    "name": "原油",
-   "price": 83.08,
-   "change": -0.6,
-   "pct": -0.72,
+   "price": 83.59,
+   "change": 0.51,
+   "pct": 0.61,
    "currency": "USD"
   },
   {
    "symbol": "BTC-USD",
    "name": "比特币",
-   "price": 59269.56,
-   "change": -52.89,
-   "pct": -0.09,
+   "price": 60380.5,
+   "change": 426.84,
+   "pct": 0.71,
    "currency": "USD"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "美元指数",
-   "price": 104.03,
-   "change": 0.02,
-   "pct": 0.02,
+   "price": 104.17,
+   "change": 0.16,
+   "pct": 0.15,
    "currency": "USD"
   }
  ],
- "quote_at": "2026-11-29T02:51:46.347824+00:00",
+ "quote_at": "2026-11-30T03:10:30.771295+00:00",
  "sources": [
   {
    "name": "Hacker News",
