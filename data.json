@@ -21,249 +21,997 @@
    "label": "世界大事"
   }
  ],
- "generated_at": "2026-12-21T00:57:00.949153+00:00",
- "source_count": 24,
+ "generated_at": "2026-12-22T03:04:35.978549+00:00",
+ "source_count": 26,
  "items": [
   {
-   "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
-   "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 · 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-21T00:39:48+00:00"
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "published": "2026-12-22T02:53:49+00:00"
   },
   {
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "url": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "published": "2026-12-22T02:52:26+00:00"
+  },
+  {
+   "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
+   "url": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
+   "published": "2026-12-22T02:48:59+00:00"
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "published": "2026-12-22T02:48:32+00:00"
+  },
+  {
+   "title": "Binance Irish holding company reports €2.8 billion pre-tax profit",
+   "url": "https://www.investing.com/news/stock-market-news/binance-irish-holding-company-reports-28-billion-pretax-profit-5099359",
    "source": "Investing.com",
    "category": "market",
    "summary": "",
-   "published": "2026-12-21T00:36:19+00:00"
+   "published": "2026-12-22T02:45:16+00:00"
   },
   {
-   "title": "LiveWire Group officer Erica Case sells $5,544 in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/livewire-group-officer-erica-case-sells-5544-in-company-stock-93CH-5097360",
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "published": "2026-12-22T02:43:08+00:00"
+  },
+  {
+   "title": "Oil holds steady as Middle East risks offset rising supply",
+   "url": "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
    "source": "Investing.com",
    "category": "market",
    "summary": "",
-   "published": "2026-12-21T00:31:03+00:00"
+   "published": "2026-12-22T02:36:24+00:00"
   },
   {
-   "title": "CrossAmerica Partners director buys $95,250 in common units",
-   "url": "https://www.investing.com/news/insider-trading-news/crossamerica-partners-director-buys-95250-in-common-units-93CH-5097359",
+   "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaa…",
+   "published": "2026-12-22T02:35:45+00:00"
+  },
+  {
+   "title": "SpaceX catches Starship booster, part one of double catch",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+   "published": "2026-12-22T02:33:04+00:00"
+  },
+  {
+   "title": "Viant Technology CEO Timothy Vanderhook sells $303,900 in stock",
+   "url": "https://www.investing.com/news/insider-trading-news/viant-technology-ceo-timothy-vanderhook-sells-303900-in-stock-93CH-5099352",
    "source": "Investing.com",
    "category": "market",
    "summary": "",
-   "published": "2026-12-21T00:30:50+00:00"
+   "published": "2026-12-22T02:30:50+00:00"
   },
   {
-   "title": "How you can give your old Apple Watch a new purpose around your home",
-   "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
-   "published": "2026-12-21T00:30:00+00:00"
-  },
-  {
-   "title": "Bracket Wins Best Cash & FX Treasury Platform for Mid-Market Companies 2026 at TrustFinance Performance Awards",
-   "url": "https://www.investing.com/news/company-news/bracket-wins-best-cash--fx-treasury-platform-for-midmarket-companies-2026-at-trustfinance-performance-awards-5097354",
+   "title": "SpaceX targets historic Starship recovery after Flight 16 booster catch",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
    "source": "Investing.com",
    "category": "market",
    "summary": "",
-   "published": "2026-12-21T00:29:45+00:00"
+   "published": "2026-12-22T02:29:49+00:00"
   },
   {
-   "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
-   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-21T00:28:12+00:00"
-  },
-  {
-   "title": "我讓AI替我打電話，發現了什麼？",
-   "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+   "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
    "source": "BBC 中文",
    "category": "world",
-   "summary": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
-   "published": "2026-12-21T00:20:43+00:00"
-  },
-  {
-   "title": "US Senate passes export-control bill amid Nvidia concerns",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after p…",
-   "published": "2026-12-21T00:19:42+00:00"
-  },
-  {
-   "title": "amd executive sells $3.17M in company stock",
-   "url": "https://www.investing.com/news/insider-trading-news/amd-executive-sells-317m-in-company-stock-93CH-5097350",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-21T00:15:59+00:00"
-  },
-  {
-   "title": "8 popular '90s gadgets you can still experience today",
-   "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
-   "published": "2026-12-21T00:15:00+00:00"
-  },
-  {
-   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-   "published": "2026-12-21T00:10:26+00:00"
-  },
-  {
-   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast La…",
-   "published": "2026-12-21T00:09:06+00:00"
-  },
-  {
-   "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking i…",
-   "published": "2026-12-21T00:01:19+00:00"
-  },
-  {
-   "title": "How to back up your Android phone files to a USB flash drive",
-   "url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Here's where to find your photos, videos and downloads.",
-   "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+   "published": "2026-12-22T02:27:47+00:00",
    "impact": true
   },
   {
-   "title": "Students narrowly escape university fire in Hama, Syria",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
    "source": "Al Jazeera",
    "category": "world",
-   "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-   "published": "2026-12-20T23:46:22+00:00"
+   "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+   "published": "2026-12-22T02:26:20+00:00"
   },
   {
-   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
-   "published": "2026-12-20T23:45:53+00:00"
-  },
-  {
-   "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
-   "url": "https://www.cnbeta.com.tw/articles/game/1591738.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "Epic Games更新了使用条款，新规将于2027年1月21日生效，适用于《堡垒之夜》《火箭联盟》和《糖豆人》等游戏。届时，用户不得将从许可产品中取得的代码或内容用于训练生成式人工智能程序。",
-   "published": "2026-12-20T23:37:17+00:00"
-  },
-  {
-   "title": "任天堂获神经网络无损压缩专利 或缩小Switch2游戏体积",
-   "url": "https://www.cnbeta.com.tw/articles/game/1591736.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "任天堂获得了一项利用小型神经网络进行文件无损压缩的专利。这项技术可以逐字节还原原文件，若能在实际产品中有效压缩游戏数据，或可缩小Switch 2游戏体积。任天堂尚未确认会在Switch 2上采用这一方案。",
-   "published": "2026-12-20T23:37:12+00:00"
-  },
-  {
-   "title": "小罗伯特·唐尼获授好莱坞星光大道第2866颗星 表彰其电影业贡献",
-   "url": "https://www.cnbeta.com.tw/articles/movie/1591734.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "Gamefa文章写道，正值《Avengers: Doctor Doom》上映前三天，罗伯特·唐尼在好莱坞星光大道获得了一颗星。好莱坞商会借此表彰他取得的杰出成就和对电影行业的贡献。",
-   "published": "2026-12-20T23:36:49+00:00"
-  },
-  {
-   "title": "Epic CEO转发争议言论 游戏AI行业论战再度升级",
-   "url": "https://www.cnbeta.com.tw/articles/game/1591732.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "Epic Games首席执行官蒂姆·斯威尼转发了一条把AI批评者说成低智商人群的推文，再次引来一波批评。这条推文出自Epic Games前业务发展副总裁乔·克莱纳。近来游戏行业一直在讨论AI能在游戏开发中发挥什么作用。",
-   "published": "2026-12-20T23:36:38+00:00"
-  },
-  {
-   "title": "任天堂将于12月22日举行《塞尔达传说》真人电影直面会 展示画面",
-   "url": "https://www.cnbeta.com.tw/articles/movie/1591730.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "任天堂确认将于2026年12月22日举行《塞尔达传说》真人电影专场直面会，届时将展示影片画面。任天堂尚未公布是否会播放完整预告，活动也没有安排新游戏消息。",
-   "published": "2026-12-20T23:36:29+00:00"
-  },
-  {
-   "title": "PS6与新Xbox或于2027年底亮相 成本或推高售价",
-   "url": "https://www.cnbeta.com.tw/articles/game/1591728.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "2026年，游戏硬件几乎全线遇上了价格难题。IGN原作者判断，2027年可能会有一些让人期待的新硬件亮相，但过去12个月里推高各类游戏硬件价格的许多因素，到了新一年仍会存在。PS6和Xbox Project Helix或许会在2027年末公布，原作者更希望能在2028年买到这两款主机，届时价格可能高得惊人。",
-   "published": "2026-12-20T23:36:20+00:00"
-  },
-  {
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This w…",
-   "published": "2026-12-20T23:34:02+00:00"
-  },
-  {
-   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-   "published": "2026-12-20T23:32:15+00:00"
-  },
-  {
-   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news pod…",
-   "published": "2026-12-20T23:32:03+00:00"
-  },
-  {
-   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
-   "published": "2026-12-20T23:31:06+00:00"
-  },
-  {
-   "title": "Which automakers are planning to use CarPlay Ultra?",
-   "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
-   "published": "2026-12-20T23:30:00+00:00"
-  },
-  {
-   "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
    "source": "Hacker News",
    "category": "tech",
    "summary": "",
-   "published": "2026-12-20T23:18:37+00:00"
+   "published": "2026-12-22T02:18:16+00:00"
+  },
+  {
+   "title": "543% and counting: Our AI’s best 2026 pick isn’t sold yet. 10 doubles already are",
+   "url": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-22T02:17:30+00:00"
+  },
+  {
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+   "published": "2026-12-22T02:17:27+00:00"
+  },
+  {
+   "title": "South Korea upgrades 2027 growth outlook as AI chip demand surges",
+   "url": "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-22T02:16:41+00:00"
+  },
+  {
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+   "published": "2026-12-22T02:11:05+00:00"
+  },
+  {
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-12-22T02:10:43+00:00"
+  },
+  {
+   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+   "published": "2026-12-22T02:00:14+00:00"
+  },
+  {
+   "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news em…",
+   "published": "2026-12-22T01:52:46+00:00"
+  },
+  {
+   "title": "Bike Around NYC",
+   "url": "https://bikenyc.netlify.app/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-12-22T01:48:30+00:00"
+  },
+  {
+   "title": "美国众议院全票通过法案，收紧芯片出口管制",
+   "url": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。法案将被提交给特朗普总统签署。 Eric Lee for The New York Times 英伟达总裁兼首席执行官黄仁勋去年在华盛顿的一场会议上发言。",
+   "published": "2026-12-22T01:42:21+00:00",
+   "impact": true
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "published": "2026-12-22T01:35:15+00:00"
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "published": "2026-12-22T01:35:00+00:00"
+  },
+  {
+   "title": "Six-storey building collapses in Konya, Turkiye",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+   "published": "2026-12-22T01:31:01+00:00"
+  },
+  {
+   "title": "5 reasons you should start using a VPN",
+   "url": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "Easily keep your data secure and view region-locked content with a VPN.",
+   "published": "2026-12-22T01:30:00+00:00"
+  },
+  {
+   "title": "Delek, PBF refineries to receive $26M in U.S. government funds to boost output",
+   "url": "https://seekingalpha.com/news/4685544-delek-pbf-refineries-to-receive-26m-in-u-s-government-funds-to-boost-output?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-22T01:14:40+00:00"
+  },
+  {
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "published": "2026-12-22T01:14:14+00:00"
+  },
+  {
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+   "published": "2026-12-22T01:12:23+00:00"
+  },
+  {
+   "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer compani…",
+   "published": "2026-12-22T00:59:17+00:00"
+  },
+  {
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-12-22T00:48:53+00:00"
+  },
+  {
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "published": "2026-12-22T00:32:05+00:00"
+  },
+  {
+   "title": "Improve your Apple TV 4K experience by doing these simple things",
+   "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+   "published": "2026-12-22T00:30:00+00:00"
+  },
+  {
+   "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+   "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:27:16+00:00"
+  },
+  {
+   "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
+   "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。",
+   "published": "2026-12-22T00:25:04+00:00"
+  },
+  {
+   "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+   "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:20:46+00:00"
+  },
+  {
+   "title": "RFI targets DAC sales near $20M in fiscal 2027 as integrated systems leads growth",
+   "url": "https://seekingalpha.com/news/4685543-rfi-targets-dac-sales-near-20m-in-fiscal-2027-as-integrated-systems-leads-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-22T00:20:22+00:00"
+  },
+  {
+   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "url": "https://sspai.com/post/121210",
+   "source": "少数派",
+   "category": "tech",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+   "published": "2026-12-22T00:17:49+00:00"
+  },
+  {
+   "title": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
+   "url": "https://seekingalpha.com/news/4685542-global-oil-market-may-not-be-as-oversupplied-as-thought-goldman-sachs-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-22T00:15:16+00:00"
+  },
+  {
+   "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+   "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-22T00:12:36+00:00"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-12-22T00:09:39+00:00"
+  },
+  {
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "url": "https://twitter.com/littmath/status/2135122318204526837",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2026-12-21T23:59:00+00:00"
+  },
+  {
+   "title": "中国时隔11年再现MERS病例：三例确诊，一人死亡",
+   "url": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。 VCG via Getty Images 10月，中国西北部新疆首府乌鲁木齐。",
+   "published": "2026-12-21T23:53:48+00:00"
+  },
+  {
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+   "published": "2026-12-21T23:50:55+00:00"
+  },
+  {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "published": "2026-12-21T23:45:00+00:00"
+  },
+  {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "published": "2026-12-21T23:35:00+00:00"
+  },
+  {
+   "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Bo…",
+   "published": "2026-12-21T23:33:40+00:00"
+  },
+  {
+   "title": "Why the difference between Ethernet cable types and categories matter",
+   "url": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+   "published": "2026-12-21T23:30:00+00:00"
+  },
+  {
+   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+   "published": "2026-12-21T23:25:00+00:00"
+  },
+  {
+   "title": "Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid",
+   "url": "https://seekingalpha.com/news/4685541-pfizer-enanta-settle-patent-disputes-over-covid-treatment-paxlovid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-21T23:18:14+00:00"
+  },
+  {
+   "title": "TC Energy plans C$5.8B expansion of Western Canadian gas pipelines over five years",
+   "url": "https://seekingalpha.com/news/4685540-tc-energy-plans-c58b-expansion-of-western-canadian-gas-pipelines-over-five-years?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-21T23:17:04+00:00"
+  },
+  {
+   "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+   "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+   "published": "2026-12-21T23:14:35+00:00"
+  },
+  {
+   "title": "开发者推出“禁Claude”许可证抗议研究限制，Claude拒绝处理相关代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591944.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "据科技媒体GIGAZINE报道，为抗议Anthropic限制外部开发者使用Claude开展大语言模型预训练研究， 开发者组织the-shop近日推出了一款名为“MIT+NO CLAUDE”（简称MITNC-1.0）的软件许可证，专门将Anthropic排除在授权范围之外。",
+   "published": "2026-12-21T23:12:37+00:00"
+  },
+  {
+   "title": "西雅图借助Google AI排查并优化红绿灯配时",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591942.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "过去在西雅图，红绿灯配时不合理，往往要等市民投诉，工程师再到路口实地研究，才会着手调整。如今，这座城市多了一位帮手：Google的人工智能会梳理驾驶数据，找出那些浪费大家时间的信号灯。目前，已有44个路口据此调整了配时，据称这些路口的车辆停车次数减少了约10%。",
+   "published": "2026-12-21T23:11:41+00:00"
+  },
+  {
+   "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股 总值或超200亿美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591940.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "马斯克和SpaceX已开始通过“特朗普账户”向美国儿童发放股票，兑现一项总价值可能超过200亿美元的捐赠承诺。周一看到的一张截图显示，随两股合计价值308美元的股票一同发出的留言写道：“你出生在历史上最好的时代！”留言接着说，SpaceX旗下的火箭、星链卫星和聊天机器人Grok等业务“将带来一个更加激动人心的未来，而现在你也拥有了其中的一部分”。",
+   "published": "2026-12-21T23:10:13+00:00"
+  },
+  {
+   "title": "OpenAI发布网络安全专用模型GPT-6.2 Cyber 漏洞利用测试成功率达82.7%",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591938.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "12月22日， OpenAI正式发布网络安全专用模型GPT-6.2 Cyber，并宣布进一步扩大旗下网络安全计划Daybreak的开放范围。 据OpenAI介绍， GPT-6.2 Cyber基于GPT-6.2 Astra打造， 是该公司迄今在发现可利用漏洞、修复相关缺陷以及检验自身补丁可靠性方面能力最强的模型。",
+   "published": "2026-12-21T23:09:59+00:00"
+  },
+  {
+   "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "12月22日，人工智能公司Anthropic发布 新一代大模型Claude Opus 5.6和Claude Sonnet 5.6， 重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改3D模型的 Claude 3D Builds功能。",
+   "published": "2026-12-21T23:09:41+00:00"
+  },
+  {
+   "title": "OpenAI发布GPT-Ada：能设计芯片、写软件，还能控制机器人",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1591934.htm",
+   "source": "cnBeta",
+   "category": "tech",
+   "summary": "OpenAI于美国当地时间12月21日宣布推出Voyager计划，向部分企业和研究机构提供前沿AI模型及相关技术能力。 该计划首款开放的模型为GPT-Ada，可用于探索芯片设计、软件开发和机器人控制等任务。",
+   "published": "2026-12-21T23:09:24+00:00"
+  },
+  {
+   "title": "Voyager stock rises on NASA's $160M award for Moon Base lunar mission",
+   "url": "https://seekingalpha.com/news/4685538-voyager-stock-rises-on-nasas-160m-award-for-moon-base-lunar-mission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2026-12-21T23:07:56+00:00"
+  },
+  {
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "published": "2026-12-21T23:06:49+00:00"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of t…",
+   "published": "2026-12-21T23:05:26+00:00",
+   "impact": true
+  },
+  {
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "published": "2026-12-21T23:02:47+00:00"
+  },
+  {
+   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+   "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "卓绝智慧，禁止使用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-21T23:01:10+00:00"
+  },
+  {
+   "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
+   "published": "2026-12-21T22:47:00+00:00"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "published": "2026-12-21T22:46:57+00:00"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "published": "2026-12-21T22:44:35+00:00",
+   "impact": true
+  },
+  {
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying a…",
+   "published": "2026-12-21T22:41:50+00:00"
+  },
+  {
+   "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing t…",
+   "published": "2026-12-21T22:34:24+00:00"
+  },
+  {
+   "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Safety inspectors shut down two rides at a funfair in Glasgow the day…",
+   "published": "2026-12-21T22:27:16+00:00"
+  },
+  {
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "published": "2026-12-21T22:11:56+00:00"
+  },
+  {
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+   "published": "2026-12-21T22:07:00+00:00"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "published": "2026-12-21T21:55:48+00:00"
+  },
+  {
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+   "published": "2026-12-21T21:46:02+00:00"
+  },
+  {
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "published": "2026-12-21T21:44:38+00:00"
+  },
+  {
+   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-sou…",
+   "published": "2026-12-21T21:42:20+00:00"
+  },
+  {
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+   "published": "2026-12-21T21:41:00+00:00"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "published": "2026-12-21T21:35:40+00:00"
+  },
+  {
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+   "published": "2026-12-21T21:31:09+00:00"
+  },
+  {
+   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+   "published": "2026-12-21T21:31:05+00:00"
+  },
+  {
+   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbi…",
+   "published": "2026-12-21T21:22:53+00:00"
+  },
+  {
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "published": "2026-12-21T21:08:03+00:00"
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahea…",
+   "published": "2026-12-21T21:06:47+00:00"
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b…",
+   "published": "2026-12-21T20:35:21+00:00"
+  },
+  {
+   "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company…",
+   "published": "2026-12-21T20:30:30+00:00"
+  },
+  {
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "published": "2026-12-21T20:29:59+00:00"
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "published": "2026-12-21T20:14:47+00:00"
+  },
+  {
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according t…",
+   "published": "2026-12-21T19:28:37+00:00"
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more tha…",
+   "published": "2026-12-21T19:26:41+00:00"
+  },
+  {
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "published": "2026-12-21T19:12:03+00:00"
+  },
+  {
+   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "published": "2026-12-21T19:11:18+00:00"
+  },
+  {
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the…",
+   "published": "2026-12-21T18:55:59+00:00"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "category": "ai",
+   "summary": "",
+   "published": "2026-12-21T18:12:39+00:00"
+  },
+  {
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases…",
+   "published": "2026-12-21T17:47:33+00:00"
+  },
+  {
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the orig…",
+   "published": "2026-12-21T17:44:41+00:00"
+  },
+  {
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software…",
+   "published": "2026-12-21T17:38:31+00:00"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "category": "ai",
+   "summary": "",
+   "published": "2026-12-21T17:08:49+00:00"
+  },
+  {
+   "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+   "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-21T17:07:13+00:00"
+  },
+  {
+   "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+   "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-21T16:45:56+00:00"
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "category": "ai",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "published": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "category": "ai",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
+   "published": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "title": "威廉王子一家發放拖曳聖誕樹應節照片",
+   "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。",
+   "published": "2026-12-21T13:35:40+00:00"
+  },
+  {
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+   "published": "2026-12-21T12:00:25+00:00"
+  },
+  {
+   "title": "新疆報告三例MERS 一人死亡 我們都知道甚麼",
+   "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡。",
+   "published": "2026-12-21T10:45:13+00:00"
+  },
+  {
+   "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
+   "url": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。",
+   "published": "2026-12-21T10:19:01+00:00"
+  },
+  {
+   "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
+   "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。",
+   "published": "2026-12-21T09:53:16+00:00"
+  },
+  {
+   "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"n…",
+   "published": "2026-12-21T09:51:22+00:00",
+   "impact": true
+  },
+  {
+   "title": "派评 | 近期值得关注的 App",
+   "url": "https://sspai.com/post/121178",
+   "source": "少数派",
+   "category": "tech",
+   "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+   "published": "2026-12-21T09:29:33+00:00"
+  },
+  {
+   "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+   "url": "https://sspai.com/post/120733",
+   "source": "少数派",
+   "category": "tech",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published": "2026-12-21T06:57:33+00:00"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "category": "ai",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "published": "2026-12-21T06:00:00+00:00"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "category": "ai",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "published": "2026-12-21T05:44:00+00:00"
+  },
+  {
+   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "url": "https://arxiv.org/abs/2612.29581",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual de…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "url": "https://arxiv.org/abs/2612.29645",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that n…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "url": "https://arxiv.org/abs/2612.29654",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,0…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+   "url": "https://arxiv.org/abs/2612.29685",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously p…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "url": "https://arxiv.org/abs/2612.29693",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest nei…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+   "url": "https://arxiv.org/abs/2612.29697",
+   "source": "arXiv cs.AI",
+   "category": "ai",
+   "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain…",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "title": "日本大幅增加军费开支，对中国保持警惕",
+   "url": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "日本政府公布新的国家安全战略，未来五年的军费开支将增至创纪录的4100亿美元，增幅达54%。日本对中国日益增长的军事实力以及来自朝鲜和俄罗斯的威胁感到担忧。 Kim Kyung-Hoon/Reuters 日本首相高市早苗已批准一项新的国家安全战略。",
+   "published": "2026-12-21T03:34:50+00:00"
+  },
+  {
+   "title": "一起盘算盘算，2026 到底哪家盘划算？",
+   "url": "https://sspai.com/post/121117",
+   "source": "少数派",
+   "category": "tech",
+   "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+   "published": "2026-12-21T03:30:00+00:00"
+  },
+  {
+   "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
+   "url": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "该委员会还在寻求黄乐及与其有关联的企业的情报记录。参议院质询商务部长及此后的行动表明，新一届国会将对设法获取美国先进芯片的中国企业网络展开强有力调查。 Ulet Ifansasti for The New York Times 正在马来西亚柔佛州建设中的Megaspeed数据中心，摄于10月。Megaspeed正因向中国走私先进芯片接受司法部调查。",
+   "published": "2026-12-21T01:43:42+00:00"
+  },
+  {
+   "title": "《沙丘3》中国首映取消，服装灵感源自达赖喇嘛“踩雷”？",
+   "url": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/?utm_source=RSS",
+   "source": "纽约时报中文",
+   "category": "world",
+   "summary": "此前《沙丘3》服装设计师曾表示，主角保罗一套服装的设计灵感来源于达赖喇嘛。北京视达赖喇嘛为寻求西藏独立的分裂主义者，长期以来一直试图削弱他的影响力。 Maria Teresa Hernandez/Associated Press 《沙丘》三部曲的终章片原定于周一和周二举行首映礼及观影活动，导演丹尼斯·维伦纽瓦也将到场。",
+   "published": "2026-12-21T01:12:57+00:00"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "category": "ai",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-21T00:00:00+00:00"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "category": "ai",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "published": "2026-12-21T00:00:00+00:00"
   },
   {
    "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
@@ -274,335 +1022,12 @@
    "published": "2026-12-20T23:11:40+00:00"
   },
   {
-   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call…",
-   "published": "2026-12-20T23:07:02+00:00"
-  },
-  {
-   "title": "Why Windows updates take so long (and how to make the next one faster)",
-   "url": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
-   "published": "2026-12-20T23:00:00+00:00"
-  },
-  {
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "published": "2026-12-20T22:39:30+00:00"
-  },
-  {
-   "title": "Mixture-of-Loops Transformer",
-   "url": "https://arxiv.org/abs/2611.34923",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-12-20T22:37:03+00:00"
-  },
-  {
-   "title": "RF Industries Q4 2026 Earnings Preview",
-   "url": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T22:35:00+00:00"
-  },
-  {
-   "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-   "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
-   "published": "2026-12-20T22:30:00+00:00"
-  },
-  {
-   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-   "published": "2026-12-20T22:28:58+00:00"
-  },
-  {
    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR World",
    "category": "world",
    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid ramp…",
    "published": "2026-12-20T22:28:46+00:00"
-  },
-  {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "published": "2026-12-20T22:19:15+00:00",
-   "impact": true
-  },
-  {
-   "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
-   "url": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T22:15:51+00:00"
-  },
-  {
-   "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?",
-   "url": "https://seekingalpha.com/news/4684878-sa-asks-who-would-be-most-impacted-by-nvidias-new-revenue-sharing-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T22:05:01+00:00"
-  },
-  {
-   "title": "Musk plans to remove engagement metrics from X’s main feed in design overhaul",
-   "url": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T21:54:51+00:00"
-  },
-  {
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "\"If it replaces human creativity, then there's a problem.\"",
-   "published": "2026-12-20T21:48:42+00:00"
-  },
-  {
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "The House could take up the bill on Monday.",
-   "published": "2026-12-20T21:05:06+00:00",
-   "impact": true
-  },
-  {
-   "title": "An Unneccessary Number of Alphas",
-   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-12-20T21:04:16+00:00"
-  },
-  {
-   "title": "SpaceX scrubs Starship Flight 16 after ground system propellant leak",
-   "url": "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T20:55:40+00:00"
-  },
-  {
-   "title": "Iskierka – programming language for synthetic data generation",
-   "url": "https://github.com/wojfil/iskierka",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-12-20T20:53:11+00:00"
-  },
-  {
-   "title": "AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen",
-   "url": "https://seekingalpha.com/news/4684876-ai-boom-masks-rising-stock-market-volatility-with-peak-expected-in-late-2027-socgen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-20T20:47:15+00:00"
-  },
-  {
-   "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and commun…",
-   "published": "2026-12-20T20:29:16+00:00"
-  },
-  {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-   "published": "2026-12-20T20:06:14+00:00"
-  },
-  {
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-12-20T19:52:05+00:00"
-  },
-  {
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "published": "2026-12-20T19:30:58+00:00"
-  },
-  {
-   "title": "The underrated pleasures of an internet radio",
-   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-   "published": "2026-12-20T18:34:00+00:00"
-  },
-  {
-   "title": "3FS: High Performance Distributed Filesystem",
-   "url": "https://github.com/deepseek-ai/3fs",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2026-12-20T18:22:56+00:00"
-  },
-  {
-   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
-   "published": "2026-12-20T18:18:35+00:00"
-  },
-  {
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
-   "published": "2026-12-20T18:18:29+00:00"
-  },
-  {
-   "title": "The Verge’s 2026 holiday gift guide",
-   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn…",
-   "published": "2026-12-20T18:00:23+00:00"
-  },
-  {
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "published": "2026-12-20T17:57:08+00:00"
-  },
-  {
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "published": "2026-12-20T17:26:34+00:00"
-  },
-  {
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-   "published": "2026-12-20T17:12:28+00:00"
-  },
-  {
-   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-   "published": "2026-12-20T17:05:00+00:00"
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "published": "2026-12-20T17:05:00+00:00"
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "published": "2026-12-20T16:45:00+00:00"
-  },
-  {
-   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecu…",
-   "published": "2026-12-20T16:38:16+00:00"
-  },
-  {
-   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-   "published": "2026-12-20T16:23:27+00:00"
-  },
-  {
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\"…",
-   "published": "2026-12-20T16:10:00+00:00"
-  },
-  {
-   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, O…",
-   "published": "2026-12-20T16:03:37+00:00"
-  },
-  {
-   "title": "Tech companies are using terms of service to block independent AI tests",
-   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restr…",
-   "published": "2026-12-20T15:54:23+00:00"
-  },
-  {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-   "published": "2026-12-20T15:29:13+00:00",
-   "impact": true
-  },
-  {
-   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-   "published": "2026-12-20T15:01:00+00:00"
-  },
-  {
-   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-   "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "All investors want for Christmas is to break even in December.",
-   "published": "2026-12-20T14:59:00+00:00"
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -614,93 +1039,12 @@
    "impact": true
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“I cannot get my head around spending.”",
-   "published": "2026-12-20T14:00:00+00:00"
-  },
-  {
-   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the esti…",
-   "published": "2026-12-20T13:58:05+00:00"
-  },
-  {
    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "source": "NPR World",
    "category": "world",
    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two…",
    "published": "2026-12-20T13:41:34+00:00"
-  },
-  {
-   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information in…",
-   "published": "2026-12-20T13:38:00+00:00"
-  },
-  {
-   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-   "source": "The Decoder",
-   "category": "ai",
-   "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matche…",
-   "published": "2026-12-20T13:15:42+00:00"
-  },
-  {
-   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-   "published": "2026-12-20T13:11:23+00:00"
-  },
-  {
-   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Contrarian analysts continue to believe the market’s trend is down",
-   "published": "2026-12-20T13:00:00+00:00"
-  },
-  {
-   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-   "published": "2026-12-20T12:05:36+00:00"
-  },
-  {
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified…",
-   "published": "2026-12-20T11:59:15+00:00"
-  },
-  {
-   "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
-   "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
-   "published": "2026-12-20T08:30:36+00:00"
-  },
-  {
-   "title": "美國擴大出口管制清單 台灣實體罕見入列",
-   "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。",
-   "published": "2026-12-20T08:14:52+00:00",
-   "impact": true
   },
   {
    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -711,157 +1055,12 @@
    "published": "2026-12-20T06:27:11+00:00"
   },
   {
-   "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
-   "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。",
-   "published": "2026-12-20T06:01:20+00:00"
-  },
-  {
-   "title": "電影《沙丘3》中國首映禮取消",
-   "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
-   "published": "2026-12-20T04:22:20+00:00"
-  },
-  {
-   "title": "從農民工到零零後派對：「殺馬特」為何在中國重新流行？",
-   "url": "https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？",
-   "published": "2026-12-20T04:02:13+00:00"
-  },
-  {
-   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
-   "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-20T03:11:08+00:00"
-  },
-  {
-   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-   "published": "2026-12-19T22:27:10+00:00",
-   "impact": true
-  },
-  {
-   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-   "published": "2026-12-19T21:46:30+00:00"
-  },
-  {
-   "title": "Our favorite Installer things of 2026",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old edit…",
-   "published": "2026-12-19T18:42:05+00:00"
-  },
-  {
-   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case…",
-   "published": "2026-12-19T18:00:18+00:00"
-  },
-  {
-   "title": "The Verge’s 2026 holiday gift guide for kids",
-   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to c…",
-   "published": "2026-12-19T15:22:04+00:00"
-  },
-  {
    "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
    "url": "https://sspai.com/post/121048",
    "source": "少数派",
    "category": "tech",
    "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
    "published": "2026-12-19T13:00:00+00:00"
-  },
-  {
-   "title": "Trump aims to cement lax methane rules for oil and gas",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-   "published": "2026-12-19T12:15:32+00:00"
-  },
-  {
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess…",
-   "published": "2026-12-19T11:58:09+00:00"
-  },
-  {
-   "title": "装了啥：少数派编辑部的年度应用",
-   "url": "https://sspai.com/prime/story/zhuanglesha-261219",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可",
-   "published": "2026-12-19T07:59:23+00:00"
-  },
-  {
-   "title": "中国古代寺庙认神指南",
-   "url": "https://sspai.com/post/119975",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
-   "published": "2026-12-19T07:45:30+00:00"
-  },
-  {
-   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-   "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-19T01:49:53+00:00"
-  },
-  {
-   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-   "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-19T00:50:02+00:00"
-  },
-  {
-   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-   "published": "2026-12-18T23:23:02+00:00"
-  },
-  {
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-   "published": "2026-12-18T22:55:08+00:00"
-  },
-  {
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-   "published": "2026-12-18T21:59:31+00:00"
   },
   {
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -872,22 +1071,6 @@
    "published": "2026-12-18T16:00:00+00:00"
   },
   {
-   "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-   "url": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "戏还得靠「懂人」来拍 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-18T14:21:44+00:00"
-  },
-  {
-   "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-   "url": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "地平线并不只想做汽车智驾。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-18T13:57:09+00:00"
-  },
-  {
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI",
@@ -896,75 +1079,11 @@
    "published": "2026-12-18T11:30:00+00:00"
   },
   {
-   "title": "本周看什么 | 最近值得一看的 9 部作品",
-   "url": "https://sspai.com/post/120995",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文",
-   "published": "2026-12-18T09:41:08+00:00"
-  },
-  {
-   "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-   "url": "https://sspai.com/prime/story/inside-release-notes-261218",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可",
-   "published": "2026-12-18T08:08:34+00:00"
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI",
-   "category": "ai",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "published": "2026-12-18T08:00:00+00:00"
-  },
-  {
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI",
-   "category": "ai",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "published": "2026-12-18T08:00:00+00:00"
-  },
-  {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "source": "Hugging Face",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-18T05:00:13+00:00"
-  },
-  {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "source": "Hugging Face",
    "category": "ai",
    "summary": "",
-   "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "source": "OpenAI",
-   "category": "ai",
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "source": "OpenAI",
-   "category": "ai",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "source": "OpenAI",
-   "category": "ai",
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "published": "2026-12-18T00:00:00+00:00"
   },
   {
@@ -1024,132 +1143,12 @@
    "published": "2026-12-17T00:00:00+00:00"
   },
   {
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "source": "DeepMind",
    "category": "ai",
    "summary": "",
    "published": "2026-12-16T20:03:38+00:00"
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "DeepMind",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-16T16:00:35+00:00"
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "source": "Google AI",
-   "category": "ai",
-   "summary": "Gemini Titanium logo on a metallic blue background",
-   "published": "2026-12-16T16:00:00+00:00"
-  },
-  {
-   "title": "Bots have taken over the internet. The data confirms it",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline…",
-   "published": "2026-12-16T14:00:00+00:00"
-  },
-  {
-   "title": "Modernizing enterprise infrastructure for AI",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But…",
-   "published": "2026-12-16T13:30:00+00:00"
-  },
-  {
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to ex…",
-   "published": "2026-12-16T13:00:00+00:00"
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "source": "DeepMind",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-15T18:01:30+00:00"
-  },
-  {
-   "title": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "source": "Google AI",
-   "category": "ai",
-   "summary": "a video showing the flow launch film",
-   "published": "2026-12-15T18:00:00+00:00"
-  },
-  {
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "source": "DeepMind",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-15T17:53:30+00:00"
-  },
-  {
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "source": "DeepMind",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-15T09:55:26+00:00"
-  },
-  {
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing ta…",
-   "published": "2026-12-15T08:24:23+00:00"
-  },
-  {
-   "title": "We might be easier to clone than we think",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling…",
-   "published": "2026-12-14T18:07:49+00:00"
-  },
-  {
-   "title": "0% intro APR until 2024 is 100% insane",
-   "url": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-reflect-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welref2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
-   "source": "CNN World",
-   "category": "world",
-   "summary": "",
-   "published": ""
-  },
-  {
-   "title": "It's official: now avoid credit card interest into 2024",
-   "url": "https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
-   "source": "CNN World",
-   "category": "world",
-   "summary": "",
-   "published": ""
-  },
-  {
-   "title": "Experts: this is the best cash back card of 2022",
-   "url": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-active-cash-card-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welac2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn",
-   "source": "CNN World",
-   "category": "world",
-   "summary": "",
-   "published": ""
   }
  ],
  "repos": [
@@ -1158,173 +1157,173 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works w…",
    "lang": "Python",
-   "stars": 36152,
-   "forks": 6153
+   "stars": 38717,
+   "forks": 6514
   },
   {
    "name": "anthropics/rattle",
    "url": "https://github.com/anthropics/rattle",
    "desc": "",
    "lang": "Rust",
-   "stars": 25776,
-   "forks": 1975
-  },
-  {
-   "name": "tiann/iDroid",
-   "url": "https://github.com/tiann/iDroid",
-   "desc": "Open an app. You're in iOS.",
-   "lang": "C++",
-   "stars": 17684,
-   "forks": 2010
+   "stars": 29951,
+   "forks": 2428
   },
   {
    "name": "the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "lang": "",
-   "stars": 12386,
-   "forks": 337
+   "stars": 19866,
+   "forks": 524
   },
   {
-   "name": "51bodila/all-uncensored-ai",
-   "url": "https://github.com/51bodila/all-uncensored-ai",
-   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model…",
-   "lang": "Python",
-   "stars": 8260,
-   "forks": 895
+   "name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "desc": "Open an app. You're in iOS.",
+   "lang": "C++",
+   "stars": 18324,
+   "forks": 2079
   },
   {
    "name": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a…",
    "lang": "C",
-   "stars": 7639,
-   "forks": 928
+   "stars": 9672,
+   "forks": 1228
   },
   {
-   "name": "saadkamal/opensky",
-   "url": "https://github.com/saadkamal/opensky",
-   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice…",
-   "lang": "JavaScript",
-   "stars": 6609,
-   "forks": 951
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model…",
+   "lang": "Python",
+   "stars": 8358,
+   "forks": 919
   },
   {
    "name": "ACE-Music/ACE-Music-V1-Flash",
    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B lang…",
    "lang": "Python",
-   "stars": 6306,
-   "forks": 325
+   "stars": 7302,
+   "forks": 354
+  },
+  {
+   "name": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice…",
+   "lang": "JavaScript",
+   "stars": 7105,
+   "forks": 1026
   },
   {
    "name": "azakhary/humanoit",
    "url": "https://github.com/azakhary/humanoit",
    "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and an…",
    "lang": "JavaScript",
-   "stars": 5430,
-   "forks": 813
+   "stars": 6299,
+   "forks": 921
   }
  ],
  "quotes": [
   {
    "symbol": "^GSPC",
    "name": "标普 500",
-   "price": 7301.33,
-   "change": 104.73,
-   "pct": 1.46,
+   "price": 7349.16,
+   "change": 47.83,
+   "pct": 0.66,
    "currency": "USD"
   },
   {
    "symbol": "^IXIC",
    "name": "纳斯达克",
-   "price": 24888.18,
-   "change": 467.98,
-   "pct": 1.92,
+   "price": 25017.28,
+   "change": 129.1,
+   "pct": 0.52,
    "currency": "USD"
   },
   {
    "symbol": "^DJI",
    "name": "道琼斯",
-   "price": 49574.63,
-   "change": 600.83,
-   "pct": 1.23,
+   "price": 49799.83,
+   "change": 225.2,
+   "pct": 0.45,
    "currency": "USD"
   },
   {
    "symbol": "^VIX",
    "name": "波动率指数",
-   "price": 17.39,
-   "change": -2.99,
-   "pct": -14.67,
+   "price": 17.0,
+   "change": -0.39,
+   "pct": -2.24,
    "currency": "USD"
   },
   {
    "symbol": "^TNX",
    "name": "美债 10 年",
-   "price": 4.98,
-   "change": 0.01,
-   "pct": 0.16,
+   "price": 5.01,
+   "change": 0.03,
+   "pct": 0.62,
    "currency": "USD"
   },
   {
    "symbol": "^HSI",
    "name": "恒生指数",
-   "price": 22006.64,
-   "change": 133.94,
-   "pct": 0.61,
+   "price": 22292.77,
+   "change": 77.97,
+   "pct": 0.35,
    "currency": "HKD"
   },
   {
    "symbol": "000001.SS",
    "name": "上证指数",
-   "price": 3619.74,
-   "change": 3.7,
-   "pct": 0.1,
+   "price": 3615.52,
+   "change": -8.74,
+   "pct": -0.24,
    "currency": "CNY"
   },
   {
    "symbol": "^N225",
    "name": "日经 225",
-   "price": 61008.2,
-   "change": 525.85,
-   "pct": 0.87,
+   "price": 61489.32,
+   "change": 50.56,
+   "pct": 0.08,
    "currency": "JPY"
   },
   {
    "symbol": "GC=F",
    "name": "黄金",
-   "price": 3700.7,
-   "change": 22.8,
-   "pct": 0.62,
+   "price": 3628.7,
+   "change": -7.2,
+   "pct": -0.2,
    "currency": "USD"
   },
   {
    "symbol": "CL=F",
    "name": "原油",
-   "price": 80.86,
-   "change": 0.17,
-   "pct": 0.21,
+   "price": 81.56,
+   "change": -0.11,
+   "pct": -0.13,
    "currency": "USD"
   },
   {
    "symbol": "BTC-USD",
    "name": "比特币",
-   "price": 45959.17,
-   "change": -446.37,
-   "pct": -0.96,
+   "price": 45479.55,
+   "change": 495.84,
+   "pct": 1.1,
    "currency": "USD"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "美元指数",
-   "price": 106.26,
-   "change": -0.03,
-   "pct": -0.03,
+   "price": 106.28,
+   "change": 0.12,
+   "pct": 0.11,
    "currency": "USD"
   }
  ],
- "quote_at": "2026-12-21T00:57:00.949153+00:00",
+ "quote_at": "2026-12-22T03:04:35.978549+00:00",
  "sources": [
   {
    "name": "Hacker News",
