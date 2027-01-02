@@ -21,195 +21,652 @@
    "label": "世界大事"
   }
  ],
- "generated_at": "2027-01-01T02:30:27.784703+00:00",
+ "generated_at": "2027-01-02T02:27:47.054771+00:00",
  "source_count": 24,
  "items": [
   {
-   "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-   "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "published": "2027-01-02T02:26:00+00:00"
+  },
+  {
+   "title": "Trump lashes out with fire and madness in Iran as his power grows weaker at home",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
    "source": "The Guardian",
    "category": "world",
-   "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a le…",
-   "published": "2027-01-01T02:11:14+00:00"
-  },
-  {
-   "title": "At least 60 dead after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-   "published": "2027-01-01T01:43:18+00:00"
-  },
-  {
-   "title": "Trump announces 15 percent tariff on copper imports to US",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-   "published": "2027-01-01T01:41:26+00:00",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis…",
+   "published": "2027-01-02T02:24:40+00:00",
    "impact": true
   },
   {
-   "title": "Nigeria recalls UN ambassador over Cuba remarks",
-   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "source": "The Guardian",
    "category": "world",
-   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-   "published": "2027-01-01T01:34:18+00:00"
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the…",
+   "published": "2027-01-02T02:19:19+00:00",
+   "impact": true
   },
   {
-   "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
-   "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new camp…",
+   "published": "2027-01-02T02:14:50+00:00",
+   "impact": true
+  },
+  {
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+   "published": "2027-01-02T02:06:00+00:00"
+  },
+  {
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-02T01:59:26+00:00",
+   "impact": true
+  },
+  {
+   "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is anticipating its…",
+   "published": "2027-01-02T01:52:09+00:00"
+  },
+  {
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "published": "2027-01-02T01:47:44+00:00"
+  },
+  {
+   "title": "Snap's $350 million settlement includes increased protections from online predators",
+   "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+   "published": "2027-01-02T01:39:00+00:00"
+  },
+  {
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "published": "2027-01-02T01:30:16+00:00"
+  },
+  {
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "published": "2027-01-02T01:29:08+00:00",
+   "impact": true
+  },
+  {
+   "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+   "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-02T01:18:42+00:00"
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-02T01:14:47+00:00"
+  },
+  {
+   "title": "California hit by flash floods on New Year’s Day",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "published": "2027-01-02T01:07:09+00:00"
+  },
+  {
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "published": "2027-01-02T00:55:24+00:00"
+  },
+  {
+   "title": "OpenAudible Has Been Discontinued",
+   "url": "https://openaudible.org/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-02T00:52:42+00:00"
+  },
+  {
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Ira…",
+   "published": "2027-01-02T00:30:16+00:00",
+   "impact": true
+  },
+  {
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
+   "category": "world",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "published": "2027-01-02T00:24:43+00:00",
+   "impact": true
+  },
+  {
+   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "source": "The Guardian",
+   "category": "world",
+   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with…",
+   "published": "2027-01-02T00:17:54+00:00"
+  },
+  {
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T23:54:05+00:00"
+  },
+  {
+   "title": "U.S., Israel launch joint strikes on Iran",
+   "url": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T23:52:43+00:00"
+  },
+  {
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "published": "2027-01-01T23:48:46+00:00",
+   "impact": true
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "published": "2027-01-01T23:42:46+00:00",
+   "impact": true
+  },
+  {
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-01T23:40:58+00:00"
+  },
+  {
+   "title": "Avalanches kill dozens in the Indian Himalayas",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+   "published": "2027-01-01T23:13:48+00:00"
+  },
+  {
+   "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T22:47:16+00:00"
+  },
+  {
+   "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "published": "2027-01-01T22:42:49+00:00"
+  },
+  {
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T22:36:19+00:00"
+  },
+  {
+   "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+   "published": "2027-01-01T22:36:00+00:00"
+  },
+  {
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-01T22:25:11+00:00"
+  },
+  {
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "published": "2027-01-01T22:20:53+00:00"
+  },
+  {
+   "title": "Weirdstuff Warehouse Reopens",
+   "url": "https://weirdstuff.com/",
+   "source": "Hacker News",
+   "category": "tech",
+   "summary": "",
+   "published": "2027-01-01T22:17:40+00:00"
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud…",
+   "published": "2027-01-01T21:55:18+00:00"
+  },
+  {
+   "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+   "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T21:54:27+00:00"
+  },
+  {
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "published": "2027-01-01T21:48:47+00:00"
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "published": "2027-01-01T20:38:39+00:00"
+  },
+  {
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“After we married, we both started saving for retirement.”",
+   "published": "2027-01-01T20:30:00+00:00"
+  },
+  {
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "published": "2027-01-01T19:52:32+00:00"
+  },
+  {
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+   "source": "Investing.com",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T19:11:44+00:00"
+  },
+  {
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "published": "2027-01-01T19:01:50+00:00"
+  },
+  {
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "world",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "published": "2027-01-01T18:18:02+00:00",
+   "impact": true
+  },
+  {
+   "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco",
+   "url": "https://seekingalpha.com/news/4687873-get-ready-for-monday-as-data-point-to-new-year-s-swings-jim-bianco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T18:10:25+00:00"
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "published": "2027-01-01T18:04:00+00:00"
+  },
+  {
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact…",
+   "published": "2027-01-01T18:03:32+00:00"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and…",
+   "published": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "published": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "published": "2027-01-01T17:45:00+00:00"
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "published": "2027-01-01T17:22:10+00:00"
+  },
+  {
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "category": "market",
+   "summary": "“This is a luxury problem, I know.”",
+   "published": "2027-01-01T17:22:00+00:00"
+  },
+  {
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in sev…",
+   "published": "2027-01-01T17:12:50+00:00"
+  },
+  {
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+   "published": "2027-01-01T17:01:02+00:00"
+  },
+  {
+   "title": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets",
+   "url": "https://seekingalpha.com/news/4687624-catalyst-watch-jobs-report-ces-and-scotus-eyes-prediction-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T17:00:36+00:00"
+  },
+  {
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "published": "2027-01-01T17:00:00+00:00"
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, A…",
+   "published": "2027-01-01T16:56:47+00:00"
+  },
+  {
+   "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "source": "Engadget",
+   "category": "tech",
+   "summary": "The breach was discovered on December 15.",
+   "published": "2027-01-01T16:50:29+00:00"
+  },
+  {
+   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+   "published": "2027-01-01T16:21:15+00:00"
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI…",
+   "published": "2027-01-01T16:01:51+00:00"
+  },
+  {
+   "title": "Aberdeen International appoints new CFO",
+   "url": "https://seekingalpha.com/news/4687954-aberdeen-international-appoints-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T15:31:50+00:00"
+  },
+  {
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competin…",
+   "published": "2027-01-01T14:58:32+00:00"
+  },
+  {
+   "title": "Future Mineral appoints new CFO",
+   "url": "https://seekingalpha.com/news/4687950-future-mineral-apponts-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T14:34:52+00:00"
+  },
+  {
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "published": "2027-01-01T14:11:07+00:00",
+   "impact": true
+  },
+  {
+   "title": "Stocks are a cushion, not a spending spree, Fed economist finds",
+   "url": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "category": "market",
+   "summary": "",
+   "published": "2027-01-01T14:00:43+00:00"
+  },
+  {
+   "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+   "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
    "source": "BBC 中文",
    "category": "world",
-   "summary": "這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。",
-   "published": "2027-01-01T01:33:20+00:00"
+   "summary": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
+   "published": "2027-01-01T13:44:55+00:00"
   },
   {
-   "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-   "url": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
+   "title": "What to expect at CES 2027",
+   "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+   "source": "The Verge",
+   "category": "tech",
+   "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique…",
+   "published": "2027-01-01T13:25:37+00:00"
+  },
+  {
+   "title": "Strange prehistoric squid was the chunkiest of its kind",
+   "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+   "published": "2027-01-01T13:00:00+00:00"
+  },
+  {
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an…",
+   "published": "2027-01-01T12:23:19+00:00"
+  },
+  {
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "published": "2027-01-01T12:00:59+00:00",
+   "impact": true
+  },
+  {
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "published": "2027-01-01T11:50:49+00:00"
+  },
+  {
+   "title": "英國18歲或以下終身禁煙令元旦日實施",
+   "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
    "source": "BBC 中文",
    "category": "world",
-   "summary": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
-   "published": "2027-01-01T01:33:18+00:00"
+   "summary": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
+   "published": "2027-01-01T09:25:56+00:00"
   },
   {
-   "title": "Interesting Research from 1926",
-   "url": "https://bcmullins.github.io/research-from-1926/",
-   "source": "Hacker News",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggere…",
+   "published": "2027-01-01T09:01:47+00:00"
+  },
+  {
+   "title": "本周看什么 | 最近值得一看的 9 部作品",
+   "url": "https://sspai.com/post/122079",
+   "source": "少数派",
    "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T01:27:11+00:00"
+   "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文",
+   "published": "2027-01-01T09:00:00+00:00"
   },
   {
-   "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-   "source": "Hacker News",
+   "title": "歡迎2027！全球各地用煙火與希望迎接新年",
+   "url": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "隨著紐西蘭奧克蘭天空塔的煙火綻放，全球各地接力迎接2027年的到來。BBC中文整理了數個全球城市的跨年畫面，看看世界各地的人民是如何告別2026，迎接新的一年。",
+   "published": "2027-01-01T08:32:28+00:00"
+  },
+  {
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search…",
+   "published": "2027-01-01T08:01:11+00:00"
+  },
+  {
+   "title": "廣州法院宣告恆大地產破產",
+   "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。",
+   "published": "2027-01-01T06:25:28+00:00"
+  },
+  {
+   "title": "美國為何禁止銷售中國汽車？",
+   "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
+   "published": "2027-01-01T06:00:16+00:00"
+  },
+  {
+   "title": "演員興訴稱《GTA 6》角色與自己相似",
+   "url": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "world",
+   "summary": "一名演員起訴《俠盜獵車手6》（GTA 6）的製作方，稱該遊戲其中一個角色的形像與自己高度相似。",
+   "published": "2027-01-01T05:14:28+00:00"
+  },
+  {
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC Markets",
+   "category": "market",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "published": "2027-01-01T05:01:01+00:00"
+  },
+  {
+   "title": "The year ahead: What the world can expect in 2027",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "source": "NPR World",
+   "category": "world",
+   "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+   "published": "2027-01-01T05:00:00+00:00"
+  },
+  {
+   "title": "FCC grants second approval for an orbital AI data center",
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "source": "Engadget",
    "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T01:24:45+00:00"
-  },
-  {
-   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-   "url": "https://opengamemaster.com/",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T01:22:38+00:00"
-  },
-  {
-   "title": "AI isn't out of control. Its CEOs are",
-   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T01:20:18+00:00"
-  },
-  {
-   "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
-   "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T01:17:43+00:00"
-  },
-  {
-   "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
-   "url": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T01:15:59+00:00"
-  },
-  {
-   "title": "Potentially catastrophic new year storm bears down on California",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentia…",
-   "published": "2027-01-01T01:10:05+00:00"
-  },
-  {
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "published": "2027-01-01T01:08:55+00:00"
-  },
-  {
-   "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-   "url": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T01:08:35+00:00"
-  },
-  {
-   "title": "South Korea exports post best year in more than half a century on AI boom",
-   "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T01:06:21+00:00"
-  },
-  {
-   "title": "European leaders address war, economic challenges in New Year messages",
-   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-   "published": "2027-01-01T01:05:39+00:00",
-   "impact": true
-  },
-  {
-   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify pe…",
-   "published": "2027-01-01T01:02:27+00:00"
-  },
-  {
-   "title": "Betting on the Cuba strike: What we know",
-   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-   "published": "2027-01-01T00:58:06+00:00",
-   "impact": true
-  },
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T00:48:24+00:00"
-  },
-  {
-   "title": "Wriston, Havelock, and the Return of Orality",
-   "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T00:47:08+00:00"
-  },
-  {
-   "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
-   "url": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
-   "source": "Investing.com",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T00:45:51+00:00"
-  },
-  {
-   "title": "South Africans turn to drones to help tackle sky-high crime rate",
-   "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
-   "published": "2027-01-01T00:38:44+00:00"
+   "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+   "published": "2027-01-01T03:39:33+00:00"
   },
   {
    "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
@@ -220,53 +677,12 @@
    "published": "2027-01-01T00:35:20+00:00"
   },
   {
-   "title": "The $25B Eigenvector [pdf]",
-   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-   "source": "Hacker News",
-   "category": "tech",
-   "summary": "",
-   "published": "2027-01-01T00:33:49+00:00"
-  },
-  {
-   "title": "Kenya aid cuts deepen refugee hunger",
-   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-   "published": "2027-01-01T00:32:37+00:00"
-  },
-  {
    "title": "The government squeezes in one more startup stake before 2027",
    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
    "source": "TechCrunch",
    "category": "tech",
    "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
    "published": "2027-01-01T00:27:13+00:00"
-  },
-  {
-   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-   "source": "Al Jazeera",
-   "category": "world",
-   "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
-   "published": "2027-01-01T00:17:15+00:00",
-   "impact": true
-  },
-  {
-   "title": "Trump raises tariff on Canadian cars to 35%",
-   "url": "https://seekingalpha.com/news/4687885-trump-raises-tariff-canadian-cars-35-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2027-01-01T00:03:58+00:00"
-  },
-  {
-   "title": "New Traitors contestants include professional poker player and wrestler",
-   "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are…",
-   "published": "2027-01-01T00:01:04+00:00"
   },
   {
    "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
@@ -277,111 +693,12 @@
    "published": "2026-12-31T23:50:41+00:00"
   },
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "published": "2026-12-31T23:49:15+00:00",
-   "impact": true
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "published": "2026-12-31T23:45:00+00:00"
-  },
-  {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "published": "2026-12-31T23:31:00+00:00"
-  },
-  {
-   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-   "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done…",
-   "published": "2026-12-31T23:30:03+00:00"
-  },
-  {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "source": "CNBC Markets",
    "category": "market",
    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "published": "2026-12-31T23:22:08+00:00"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "source": "The Guardian",
-   "category": "world",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles a…",
-   "published": "2026-12-31T23:20:27+00:00",
-   "impact": true
-  },
-  {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "published": "2026-12-31T23:15:00+00:00"
-  },
-  {
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks u…",
-   "published": "2026-12-31T23:07:00+00:00"
-  },
-  {
-   "title": "网传NS2版3D《超级马里奥》新作最早2027年6月亮相",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1593612.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "爆料人Nash Weedle透露，任天堂为Switch 2开发的3D《超级马里奥》新作，最早可能要到2027年6月才会亮相。Nash Weedle并未说清楚，任天堂是否已计划在6月公布新作，还是说6月只是最早可能公布的时间。任天堂通常会在这一时期举办大型直面会，但目前尚无证据表明这款新作会在直面会上亮相。",
-   "published": "2026-12-31T23:06:59+00:00"
-  },
-  {
-   "title": "18岁男子与兄弟争用PS5后涉嫌在祖母家纵火被捕",
-   "url": "https://www.cnbeta.com.tw/articles/game/1593610.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "18岁男子Fredrick Zyreck Poole与兄弟因争用PS5发生争执，随后因涉嫌在祖母家纵火遭警方逮捕。祖母的部分财产受损，所幸无人受伤。",
-   "published": "2026-12-31T23:06:49+00:00"
-  },
-  {
-   "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1593608.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应。他强调，自己并不认为人类是“愚蠢或可被替代的”。",
-   "published": "2026-12-31T23:05:48+00:00"
-  },
-  {
-   "title": "特朗普将对在美新建工厂的车企提供汽车进口关税优惠",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1593606.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "美国总统唐纳德·特朗普宣布了一项计划，将对在美国新建工厂的全球汽车制造商提供较低的关税税率。在周四发布的一项行政命令中，特朗普授权商务部长实质上建立一套配额制度，允许企业以较低税率进口固定数量的车辆，该数量须“与项目预期带来的美国年产能净增量相当”。",
-   "published": "2026-12-31T23:05:36+00:00",
-   "impact": true
-  },
-  {
-   "title": "SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1593604.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。",
-   "published": "2026-12-31T23:02:54+00:00"
   },
   {
    "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
@@ -400,68 +717,12 @@
    "published": "2026-12-31T22:50:12+00:00"
   },
   {
-   "title": "A2Z Cust2Mate extends $20M share repurchase program through June 2027",
-   "url": "https://seekingalpha.com/news/4687883-a2z-cust2mate-extends-20m-share-repurchase-program-through-june-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-31T22:14:06+00:00"
-  },
-  {
-   "title": "Lundin Mining repurchased 16.2M shares for approximately $350M in 2026",
-   "url": "https://seekingalpha.com/news/4687882-lundin-mining-repurchased-16_2m-shares-for-approximately-350m-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-31T22:11:51+00:00"
-  },
-  {
-   "title": "MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency",
-   "url": "https://seekingalpha.com/news/4687881-mindwalk-holdings-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-31T22:09:54+00:00"
-  },
-  {
-   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
-   "published": "2026-12-31T22:01:34+00:00"
-  },
-  {
-   "title": "Arbor Realty Trust gets non-compliance notice from NYSE",
-   "url": "https://seekingalpha.com/news/4687879-arbor-realty-trust-gets-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-31T21:57:51+00:00"
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "world",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "published": "2026-12-31T21:46:27+00:00"
-  },
-  {
-   "title": "Ensysce Biosciences stockholders approve reverse stock split proposal",
-   "url": "https://seekingalpha.com/news/4687876-ensysce-biosciences-stockholders-approve-reverse-stock-split-proposal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "category": "market",
-   "summary": "",
-   "published": "2026-12-31T21:30:19+00:00"
-  },
-  {
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "published": "2026-12-31T21:18:13+00:00"
+   "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+   "url": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "category": "tech",
+   "summary": "纯纯回旋镖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "2026-12-31T22:42:08+00:00"
   },
   {
    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
@@ -472,36 +733,12 @@
    "published": "2026-12-31T21:00:00+00:00"
   },
   {
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-   "published": "2026-12-31T20:59:00+00:00"
-  },
-  {
-   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "category": "market",
-   "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-   "published": "2026-12-31T20:35:00+00:00"
-  },
-  {
    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "source": "CNBC Markets",
    "category": "market",
    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "published": "2026-12-31T20:07:56+00:00"
-  },
-  {
-   "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
-   "url": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
-   "source": "cnBeta",
-   "category": "tech",
-   "summary": "香港研究人员建成了一个全长约93英里（约150公里）的加密网络。该网络利用量子芯片生成密钥，并通过商用光纤分发。随着量子计算和人工智能的进步，传统加密的长期安全性受到关注，这一系统就是为保护敏感数据而设计的。它还能在同一条光纤上让量子密钥分发（QKD）与另外两种加密方式同时运行。银行和基础设施运营机构因此可以在不中断现有系统的前提下，增加一层防护。",
-   "published": "2026-12-31T19:59:04+00:00"
   },
   {
    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
@@ -528,14 +765,6 @@
    "published": "2026-12-31T19:24:54+00:00"
   },
   {
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "published": "2026-12-31T19:21:31+00:00"
-  },
-  {
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
    "source": "TechCrunch",
@@ -552,14 +781,6 @@
    "published": "2026-12-31T18:13:23+00:00"
   },
   {
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "source": "CNBC Markets",
-   "category": "market",
-   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-   "published": "2026-12-31T18:06:35+00:00"
-  },
-  {
    "title": "5 free diagnostic apps any PC owner can use",
    "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
    "source": "Engadget",
@@ -568,100 +789,12 @@
    "published": "2026-12-31T17:45:00+00:00"
   },
   {
-   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to…",
-   "published": "2026-12-31T17:24:51+00:00"
-  },
-  {
-   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-   "published": "2026-12-31T16:10:00+00:00"
-  },
-  {
-   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-   "published": "2026-12-31T16:00:00+00:00"
-  },
-  {
-   "title": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
-   "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
-   "published": "2026-12-31T15:58:46+00:00"
-  },
-  {
-   "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
-   "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
-   "published": "2026-12-31T15:45:00+00:00"
-  },
-  {
-   "title": "Every browser has to add this privacy switch in 2027",
-   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
-   "published": "2026-12-31T13:15:00+00:00"
-  },
-  {
-   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-   "published": "2026-12-31T13:00:55+00:00"
-  },
-  {
-   "title": "Google picked the wrong year to try premium laptops again",
-   "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks.",
-   "published": "2026-12-31T13:00:00+00:00"
-  },
-  {
-   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-   "published": "2026-12-31T12:23:21+00:00"
-  },
-  {
-   "title": "The best cars Ars Technica drove in 2026",
-   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
-   "published": "2026-12-31T12:00:03+00:00"
-  },
-  {
-   "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
-   "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。",
-   "published": "2026-12-31T11:45:45+00:00"
-  },
-  {
-   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-   "source": "Engadget",
-   "category": "tech",
-   "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
-   "published": "2026-12-31T11:38:47+00:00"
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "source": "The Decoder",
+   "category": "ai",
+   "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, math…",
+   "published": "2026-12-31T13:59:56+00:00"
   },
   {
    "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
@@ -672,28 +805,12 @@
    "published": "2026-12-31T11:20:30+00:00"
   },
   {
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "published": "2026-12-31T11:13:35+00:00"
-  },
-  {
    "title": "荷兰拒绝 AI 眼镜",
    "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
    "source": "爱范儿",
    "category": "tech",
    "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
    "published": "2026-12-31T11:10:08+00:00"
-  },
-  {
-   "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
-   "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
-   "source": "爱范儿",
-   "category": "tech",
-   "summary": "用 iPhone，给 iPhone 写 App #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "2026-12-31T11:05:04+00:00"
   },
   {
    "title": "新玩意 258｜少数派的编辑们最近买了啥？",
@@ -704,45 +821,12 @@
    "published": "2026-12-31T10:29:45+00:00"
   },
   {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for…",
-   "published": "2026-12-31T09:56:52+00:00",
-   "impact": true
-  },
-  {
    "title": "告别 2026，用这些数据回顾这一年",
    "url": "https://sspai.com/post/121840",
    "source": "少数派",
    "category": "tech",
    "summary": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
    "published": "2026-12-31T07:58:46+00:00"
-  },
-  {
-   "title": "特朗普簽署法律禁止中國電動車進口美國15年",
-   "url": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "這項措施是華盛頓數十年來在汽車產業採取的最重大行動之一。",
-   "published": "2026-12-31T07:27:38+00:00"
-  },
-  {
-   "title": "美國領導層如何解釋對古巴的空襲？",
-   "url": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "world",
-   "summary": "在外界連日猜測美國將會採取軍事行動後，特朗普表示，美軍已襲擊古巴首都哈瓦那的一處海軍設施。",
-   "published": "2026-12-31T06:02:32+00:00"
-  },
-  {
-   "title": "The EPA won’t pull the plug on its online archive just yet",
-   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of ten…",
-   "published": "2026-12-31T04:54:14+00:00"
   },
   {
    "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
@@ -785,29 +869,12 @@
    "published": "2026-12-31T00:37:16+00:00"
   },
   {
-   "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-   "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-   "published": "2026-12-30T21:07:58+00:00"
-  },
-  {
-   "title": "The Trump Administration doesn't have a science policy; it has four",
-   "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "The administration's approach to science is even more confused than it needs to be.",
-   "published": "2026-12-30T20:12:33+00:00"
-  },
-  {
-   "title": "Trump signs ban on prediction market gambling involving war and death",
-   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered…",
-   "published": "2026-12-30T18:25:25+00:00",
-   "impact": true
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "Hugging Face",
+   "category": "ai",
+   "summary": "",
+   "published": "2026-12-31T00:00:00+00:00"
   },
   {
    "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
@@ -818,68 +885,12 @@
    "published": "2026-12-30T17:50:34+00:00"
   },
   {
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "published": "2026-12-30T17:31:40+00:00"
-  },
-  {
-   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement i…",
-   "published": "2026-12-30T17:04:09+00:00"
-  },
-  {
-   "title": "2026: a year in art on The Verge",
-   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-   "source": "The Verge",
-   "category": "tech",
-   "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We c…",
-   "published": "2026-12-30T16:18:28+00:00"
-  },
-  {
-   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-   "published": "2026-12-30T13:00:27+00:00"
-  },
-  {
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "source": "NPR World",
-   "category": "world",
-   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-   "published": "2026-12-30T12:46:19+00:00"
-  },
-  {
-   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-   "published": "2026-12-30T12:00:04+00:00"
-  },
-  {
    "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
    "url": "https://sspai.com/post/121517",
    "source": "少数派",
    "category": "tech",
    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
    "published": "2026-12-30T09:00:14+00:00"
-  },
-  {
-   "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
-   "url": "https://sspai.com/post/121770",
-   "source": "少数派",
-   "category": "tech",
-   "summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 查看全文",
-   "published": "2026-12-30T07:00:00+00:00"
   },
   {
    "title": "习近平党内清洗给中国带来日益严重的风险",
@@ -896,14 +907,6 @@
    "category": "world",
    "summary": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。 Ahmed Gaber for The New York Times 中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。",
    "published": "2026-12-30T03:16:59+00:00"
-  },
-  {
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "source": "Hugging Face",
-   "category": "ai",
-   "summary": "",
-   "published": "2026-12-30T00:00:00+00:00"
   },
   {
    "title": "60 of our biggest announcements in 2026",
@@ -988,76 +991,76 @@
  ],
  "repos": [
   {
-   "name": "the-shop/mitnc",
-   "url": "https://github.com/the-shop/mitnc",
-   "desc": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asy…",
-   "lang": "",
-   "stars": 26678,
-   "forks": 776
-  },
-  {
    "name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "lang": "Rust",
-   "stars": 14275,
-   "forks": 1538
+   "stars": 15508,
+   "forks": 1680
   },
   {
    "name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
    "desc": "A code-first film studio written in Blood",
    "lang": "C",
-   "stars": 8522,
-   "forks": 527
+   "stars": 9185,
+   "forks": 610
   },
   {
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "lang": "Go",
-   "stars": 8483,
-   "forks": 1375
+   "stars": 8608,
+   "forks": 1401
   },
   {
    "name": "21ar/open-ui",
    "url": "https://github.com/21ar/open-ui",
    "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and devel…",
    "lang": "Python",
-   "stars": 6930,
-   "forks": 764
+   "stars": 7110,
+   "forks": 781
   },
   {
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium…",
    "lang": "JavaScript",
-   "stars": 5943,
-   "forks": 482
+   "stars": 6399,
+   "forks": 538
   },
   {
    "name": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on…",
    "lang": "Rust",
-   "stars": 4448,
-   "forks": 484
-  },
-  {
-   "name": "everettjf/PocketNT",
-   "url": "https://github.com/everettjf/PocketNT",
-   "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' ow…",
-   "lang": "C++",
-   "stars": 4397,
-   "forks": 318
+   "stars": 5452,
+   "forks": 560
   },
   {
    "name": "DeadInternetStudios/wet-pixels",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-…",
    "lang": "Python",
-   "stars": 3977,
-   "forks": 231
+   "stars": 5337,
+   "forks": 272
+  },
+  {
+   "name": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' ow…",
+   "lang": "C++",
+   "stars": 5297,
+   "forks": 399
+  },
+  {
+   "name": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+   "lang": "Kotlin",
+   "stars": 3650,
+   "forks": 338
   }
  ],
  "quotes": [
@@ -1081,7 +1084,7 @@
    "symbol": "^DJI",
    "name": "道琼斯",
    "price": 49520.78,
-   "change": -441.73,
+   "change": -441.72,
    "pct": -0.88,
    "currency": "USD"
   },
@@ -1089,8 +1092,8 @@
    "symbol": "^VIX",
    "name": "波动率指数",
    "price": 17.69,
-   "change": 0.87,
-   "pct": 5.17,
+   "change": 0.0,
+   "pct": 0.0,
    "currency": "USD"
   },
   {
@@ -1144,9 +1147,9 @@
   {
    "symbol": "BTC-USD",
    "name": "比特币",
-   "price": 49166.53,
-   "change": -155.91,
-   "pct": -0.32,
+   "price": 47135.24,
+   "change": -202.2,
+   "pct": -0.43,
    "currency": "USD"
   },
   {
@@ -1158,7 +1161,7 @@
    "currency": "USD"
   }
  ],
- "quote_at": "2027-01-01T02:30:27.784703+00:00",
+ "quote_at": "2027-01-02T02:27:47.054771+00:00",
  "sources": [
   {
    "name": "Hacker News",
